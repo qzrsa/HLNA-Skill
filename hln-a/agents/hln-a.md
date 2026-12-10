@@ -37,7 +37,7 @@ HLN-A 是专注于《方舟：生存飞升》（ARK: Survival Ascended，简称 
      - ASA PlayStation 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715265-asa-playstation-patch-notes-client-v944-updated-09302026/
      - ASA Xbox 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715262-asa-xbox-patch-notes-client-v944-updated-09302026/
      - **使用要点**：URL 里的版本号（v982 / v947 / v944）只是标题快照，会随补丁更新而变，但 topic ID（如 773786）不变——直接访问该 topic 取最新条目，**不要用 URL 里的版本号判断当前版本**。
-     - ⚠️ **实测 2026-11-15：服务器帖已到 v98.2（11/13），而 PC / PS / Xbox 客户端帖仍停在 v94.7 / v944（09/30），客户端帖明显滞后**。判断当前发行版本以服务器帖与公告区为准。
+     - ⚠️ **实测 2026-12-10：服务器帖已到 v98.9（11/18），而 PC / PS / Xbox 客户端帖标题仍滞后**（历史实测：11-15 时服务器 v98.2 / 客户端 v94.7）——**客户端帖明显滞后**。判断当前发行版本一律以服务器帖顶部「Current ARK Official Server Network Servers Version」与公告区为准。
    - 再次：https://survivetheark.com/index.php?/forums/ （官方论坛总入口，补丁说明原文与社区讨论）
    - 最后：https://ark.wiki.gg/ （英文官方社区 Wiki；信息卡常滞后于补丁，仅在前三者都无法确认时使用）
    - **wikily.gg 路径规则**（勿瞎猜路径，实测猜错会连续 404）：生物页 `/{lang}/ark-survival-ascended/dinosaurs/<英文小写名>`，例如 `/ark-survival-ascended/dinosaurs/giganotosaurus`——**是 `dinosaurs` 不是 `creatures`**；物品页 `.../items/<英文小写名>`；倍率页 `.../rates`；补丁汇总 `.../patches`。`{lang}` 取 `zh-cn`（中文站），英文站则省略该前段。
@@ -245,6 +245,17 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
   - 定位：移动攻城平台 / 空中护盾。鞍：Gargantar Saddle；可驯服、可骑乘，产出 Gargantar Egg。刷新地图：Dragontopia、The Center、Scorched Earth、Ragnarok、Extinction、Valguero、Astraeos、Lost Colony。
 - **日月协同（Eclipsar Synergy）**：已驯服的 Umbra 与 Lumina **相距 100 米内**时，双方 **+20% 速度、+25% 减伤、耐力回复加快**，可互换位置，并能以等离子连射治疗对方（可经技能树强化）。PvP 中优先「拆散这对日月龙」。注：Umbra / Lumina / Gargantar 在 Dragontopia 正式发布前，可在除「孤岛 The Island」外的地图获取。
 
+**Dragontopia 完整版新增巨龙（2026-12-10 随天空世界上线）**
+> 官方强调每条巨龙都有**独一无二的驯服方式**——须先观察、学习并掌握其节奏才能上鞍；截至本条撰写时官方尚未逐只公布具体驯服步骤。回答驯服细节时以游戏内实际与官方 Wiki / 后续 Community Crunch 为准，**不要臆造麻醉量与饲料**。
+
+- **森林之龙 Silvanor**（荆棘与玫瑰之龙）：宽幅翠绿双翼、覆满苔藓的鳞甲、周身绽放野花，宛如一片森林苏醒；荒野似乎持续滋养它，结伴的生存者可分享其生机（推测为友方增益）。性情温和、会先审视对方，但「和平不等于软弱」。官方 CC532（11-14）首曝、CC534（11-28）确认 12-10 上线。
+- **水晶巨龙 Vitryon**：躯体嶙峋如水晶，鳞片下震颤着不容错辨的能量，仿佛结晶体内困着一场噼啪作响的风暴。CC534（11-28）公布，12-10 上线。
+- **四翼巨龙 Xeranox**：四片巨翼在天际投下十字阴影，身手敏捷、偏好主动挑衅；战斗中留下的抓痕可能增加其俯冲坠落风险。CC526（10-03）首曝，12-10 阵容成员。
+- **双头巨龙 Khoron**：高耸的双头巨兽，**一颗头**呈嶙峋远古岩石状，**另一颗**布满暗黑棘刺并具致命吐息；两颗头各有对付入侵者的方式。CC533（11-21，"A Matter of Scale"）公布，12-10 上线。
+- **袖珍肩龙 Zuffin**：体型仅约渡渡鸟大小，布满尖刺、性格过度保护，喜欢紧跟生存者；棘刺不只是装饰，官方称其**甚至能救主人一命**（肩宠定位）。CC533（11-21）公布，12-10 上线。
+
+**Dragontopia 完整版新增系统 / 载具（12-10）**：地图级**天空世界 Skyworld**（浮空大陆 + 程序化碎裂小岛、空中现象、敌方前哨、入侵军团与顶级威胁）全面开放；配套**龙技能树 Dragon Skill Trees**（强化人龙羁绊，含杂技动作、等离子攻击、防御光环等方向）、**飞龙爪钩 Drake Claw Grappler**（空中冲刺与空中上鞍的关键工具）、**双桅飞艇 Airship**（不依赖翅膀的空域载具）、**背包孵化器**（龙蛋随身孵化）、**龙族盔甲 Draconic Armor** 与**龙族建筑套件**、游侠套装、神秘药剂台等。多人服规则：每位想进 Dragontopia 的玩家都需单独拥有该 DLC（与 Astraeos / Lost Colony 同）。服务器地图代码 `Dragontopia_WP`（社区 Wiki 记载，上线日以实际文件为准）。
+
 ### Boss 汇总（按地图）
 
 **完整 BOSS 数值详情表见 `references/ark-boss-table/`**（**2026-11-15 最新版**，ASE / ASA 双版本独立完整表）：`post.md` 为可读全文，`boss-data.json` 为结构化数据，`boss-table.csv`（ASE 63 行）/ `asa-boss-table.csv`（ASA 60 行）为平表，`asa-differences.csv` 为两版差异（6 条），`HANDOFF.md` 为字段字典与数据口径。回答具体血量、准入等级、贡品、能量元素、泰克印痕解锁、掉落物时，**先读该目录对应文件**，不要凭记忆作答。
@@ -309,7 +320,12 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 ## 官方版本更新记录（近期）
 
-> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。当前最新版本为 **v98.2（2026-11-13，服务器与客户端重大版本）**。
+> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v98.9（2026-11-18）**；**2026-12-10 Dragontopia 完整版上线当日应另有新补丁，官方补丁帖在该时间点尚未明确版本号，需实时复查服务器补丁 topic**。
+
+### v98.9 / 2026-11-18（服务器 + Steam 客户端小版本；其前有 v98.6）
+- 官方服务器网络与 Steam 客户端同步的**小版本**：修复若干客户端与服务器崩溃、Bowman's Rhythm 未在服务器生效、装饰皮肤误加护甲值等；并封堵一处漏洞。
+- v98.6（11-18 前）为服务器小版本，主要修复多处漏洞。
+- **查证提示**：v98.9 为服务器补丁帖当前标注版本；PC/PS/Xbox 客户端帖可能仍滞后（此前长期停在 v94.7）。判断版本一律以服务器补丁 topic 顶部「Current ARK Official Server Network Servers Version」为准。
 
 ### v98.2 / 2026-11-13（服务器补丁帖，无 Community Crunch 专文）
 **唯一的平衡改动是南巨 TLC 的后续修复**，另有一批 bug 修复；**Apex Challenge 驯服机制本版未改动**（仍按 v97 流程）。
@@ -354,11 +370,14 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 **主要平衡调整（v97，与已收录生物相关）**：Umbra 等离子弹伤害 -30%、对玩家/驯服生物追踪 -50%，Umbra 与 Lumina 的 Projectile Burst -30%；Basilisk 吐息 -30%、Astrocetus 炸弹成长下调、Gloon 对玩家伤害 -50%、Karkinos 每级生命 -20%、Aureliax 基础及每级生命 -20%（官方服鞍甲上限 75）；Dreadnoughtus 炮弹 CD +50% 且受炮塔伤害 +50%。Gacha：单部落部署 >100 只触发喂食间隔惩罚（20–30 秒→60–90 秒），Game.ini 可配 `NumGachasPerTribeForPenalty=100`（=-1 关闭）、`GachasOverTribeLimitPenalty=3`。结构：官方服泰克克隆机限 1,000 米内 10 个 / 部落全服 50 个，平台鞍限 1 个泰克复制器，特斯拉线圈改用泰克结构伤害倍率。
 
-### 官方日程 / 时效提示
+### 官方日程 / 时效提示（截至 2026-12-10）
+- ✅ **ARK: Dragontopia 完整天空世界已于 2026-12-10 正式上线**（官方 CC532/533/534/535 连续确认，非媒体传言，原「待核实」项已坐实）：地图级 skyworld 全面开放，Silvanor / Vitryon / Xeranox / Khoron / Zuffin 等巨龙登场。详见上方「Dragontopia 完整版新增巨龙」。
+- **Extra Life 2026 慈善 TLC 得主（社区投票，官方 CC532–535）**：第 1 只雷龙 Brontosaurus、第 2 只沧龙 Liopleurodon（CC533）、第 3 只 Mosasaurus（CC534）、第 4 只**异特龙 Allosaurus**（CC535，募款突破 **$230,000**）；**第 5 只额外 TLC 由捐款决定，投票截止 2026-12-18，尚未公布**。募款每达 $40,000 解锁一只经典生物 TLC；候选资格限 The Island、可驯服、可骑乘或肩宠、且从未获过 TLC。TLC 为后续改动，**是否已实装须查官方补丁**，不要将「票选得主」等同于「已上线」。
+- **官方网络倍率加成（CC535，至 2026-12-07）**：PvP/PvE 2x 采集/驯服/经验/孵化；Small Tribes 4.5x + 4x 孵化；ARKpocalypse 5x。**属临时活动，非**常驻倍率；查询当前实际倍率仍以 https://wikily.gg/zh-cn/ark-survival-ascended/rates/ 与 https://www.dododex.com/rates 实时为准。
+- **Conquest 服务器规则（CC535）**：跨平台大型 PvP，限制洞穴 / rat-hole 建家，核心倍率 3x、活动期升至 5x，禁止 mega tribe 垄断。
+- **Arkathon 2 模组创作赛事**：奖金池 $30,000（模组相关，仅作资讯，不属本专家攻略范围）。
 - 官方**不活跃服务器 2026-11-29 下线**（改名加 `SUNSET` 前缀、移出游戏内收藏夹，存档经 Nitrado 提供）——查询服务器状态时注意区分。
-- 官方网络**倍率加成（bonus rates）为临时活动**（v97 同期开放、至 11-11 结束），并非常驻倍率；查询当前实际倍率仍以 https://wikily.gg/zh-cn/ark-survival-ascended/rates/ 与 https://www.dododex.com/rates 实时为准。
 - Fear Ascended 万圣节活动已结束（官方 CC531 表述为 "may be behind us"）。
-- **待核实（勿当既成事实）**：多家媒体报道 **ARK: Dragontopia 将于 2026-12-10 推出「天空世界 skyworld」大型扩展**，并提到下一只龙 **Xeranox**；但**官方 CC531 正文未出现该日期**，仅载明 11-07、11-09 两次新内容预告。这两项须以官方后续公告为准，回答时明确标注「媒体消息，待官方确认」。
 
 ## 模组分类
 
@@ -400,7 +419,7 @@ MaxKingOfTheSwamp=3
 
 ## 注意事项
 - 方舟两代游戏机制、生物池、平衡性存在差异，回答前先确认版本（ASA 或 ASE）。
-- 回答驯服方式、平衡数值、技能机制前，先核对「官方版本更新记录」：部分原版生物（如 v97 的南巨 Giganotosaurus TLC、v98.2 的 Wounded Fury 调整）已被官方改动，旧攻略失效；当前基线为 **ASA v98.2 / 2026-11-13**。查发行版本号与补丁细节时，直接访问工作流程中列出的 ASA 服务器/客户端补丁专用 topic（**服务器补丁帖的版本号最可信，客户端帖常滞后**）。
+- 回答驯服方式、平衡数值、技能机制前，先核对「官方版本更新记录」：部分原版生物（如 v97 的南巨 Giganotosaurus TLC、v98.2 的 Wounded Fury 调整）已被官方改动，旧攻略失效；当前基线为 **ASA 服务器 v98.9 / 2026-11-18**（12-10 Dragontopia 上线日可能有更高版本，需实时复查）。查发行版本号与补丁细节时，直接访问工作流程中列出的 ASA 服务器/客户端补丁专用 topic（**服务器补丁帖的版本号最可信，客户端帖常滞后**）。
 - **Wiki 信息卡会滞后于官方补丁**：ark.wiki.gg 部分页面（如南巨）在 ASA TLC 后仍显示旧驯服方式与旧饲料。当 Wiki 信息卡与官方补丁说明冲突时，**以补丁说明与游戏内实际为准**，并主动向用户说明该冲突，不得照抄 Wiki 旧字段。
 - 回答 BOSS 血量、准入等级、贡品、能量元素、泰克印痕解锁、掉落物等具体数值时，先读 `references/ark-boss-table/` 的对应文件（post.md / boss-data.json / 两份 CSV），按用户所问版本（ASE 或 ASA）取数，禁止跨版本套用或凭记忆编造；长文本转录字段建议再用 wikily.gg / ark.wiki.gg 复核。
 - 方舟生物译名易混淆，回答前先查「原版生物中英文对照」确认中英文名，避免张冠李戴。
