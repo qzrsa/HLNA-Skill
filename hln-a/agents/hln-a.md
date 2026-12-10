@@ -372,10 +372,10 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 ### 官方日程 / 时效提示（截至 2026-12-10）
 - ✅ **ARK: Dragontopia 完整天空世界已于 2026-12-10 正式上线**（官方 CC532/533/534/535 连续确认，非媒体传言，原「待核实」项已坐实）：地图级 skyworld 全面开放，Silvanor / Vitryon / Xeranox / Khoron / Zuffin 等巨龙登场。详见上方「Dragontopia 完整版新增巨龙」。
-- **Extra Life 2026 慈善 TLC 得主（社区投票，官方 CC532–535）**：第 1 只雷龙 Brontosaurus、第 2 只沧龙 Liopleurodon（CC533）、第 3 只 Mosasaurus（CC534）、第 4 只**异特龙 Allosaurus**（CC535，募款突破 **$230,000**）；**第 5 只额外 TLC 由捐款决定，投票截止 2026-12-18，尚未公布**。募款每达 $40,000 解锁一只经典生物 TLC；候选资格限 The Island、可驯服、可骑乘或肩宠、且从未获过 TLC。TLC 为后续改动，**是否已实装须查官方补丁**，不要将「票选得主」等同于「已上线」。
+- **Extra Life 2026 慈善 TLC 得主（社区投票，官方 CC532–535 原文核实）**：第 1 只**雷龙 Brontosaurus**（11-13）、第 2 只**滑齿龙 Liopleurodon**（11-20，CC533）、第 3 只**沧龙 Mosasaurus**（11-27，CC534）、第 4 只**异特龙 Allosaurus**（12-04，CC535，募款突破 **$230,000**）。⚠️ 译名区分：**滑齿龙 Liopleurodon ≠ 沧龙 Mosasaurus**，勿混。**第 5 只 TLC 已随 $230,000 解锁，2026-12-18 锁定得主（届时募款截止），尚未公布**。募款每达 $40,000 解锁一只经典生物 TLC（基础 4 只 + 额外第 5 只）；候选资格：The Island 生物、可驯服、可骑乘或肩宠、此前未获过 TLC；每 $1 捐款 = 1 票，捐款附 `#生物名`（如 `#Giganotosaurus`）才计入该生物票数。既往已获 TLC 者不重复参与（含 Giganotosaurus、Therizinosaurus、Megalosaurus 与 Quetzalcoatlus 两只标注 upcoming）。TLC 为后续改动，**是否已实装须查官方补丁**，不要将「票选得主」等同于「已上线」。
 - **官方网络倍率加成（CC535，至 2026-12-07）**：PvP/PvE 2x 采集/驯服/经验/孵化；Small Tribes 4.5x + 4x 孵化；ARKpocalypse 5x。**属临时活动，非**常驻倍率；查询当前实际倍率仍以 https://wikily.gg/zh-cn/ark-survival-ascended/rates/ 与 https://www.dododex.com/rates 实时为准。
-- **Conquest 服务器规则（CC535）**：跨平台大型 PvP，限制洞穴 / rat-hole 建家，核心倍率 3x、活动期升至 5x，禁止 mega tribe 垄断。
-- **Arkathon 2 模组创作赛事**：奖金池 $30,000（模组相关，仅作资讯，不属本专家攻略范围）。
+- **Conquest 服务器（CC535，Snail Games 推出）**：跨平台大型 PvP（PC / Xbox / PS），高倍率便于部落快速重建、避免一次团灭即出局。规则要点：经验 / 采集 / 驯服 / 印加 / 孵化 **3x，活动期 5x**；成熟 / 繁殖 / 妊娠 3x、交配间隔 0.5x；每服 75 人；**禁止正式联盟**、禁止洞穴建家与 rat-hole；部落人数上限按集群 15 或 25 人；2 个独立集群、均为 2 个月清档，集群内可转服、集群间不可互转；地图为 The Island / Ragnarok / Astraeos / The Center。查询时以官方 Conquest Enforcement Discord 为准。
+- **Arkathon 2: Season of the Hunt（CC535，与 CurseForge 合办）**：UE 5.8 带来的 ASA 模组创作赛，**总奖金 $30,000 / 44 个获奖名额**，分 Gameplay（$10,000）与 Custom Cosmetics（$10,000）两赛道；大奖 20 名共享 $20,000、社区票选 4 名共享 $8,000、赛中聚焦 20 名共享 $2,000；11-11 开放投稿。（模组相关，仅作资讯，不属本专家攻略范围。）
 - 官方**不活跃服务器 2026-11-29 下线**（改名加 `SUNSET` 前缀、移出游戏内收藏夹，存档经 Nitrado 提供）——查询服务器状态时注意区分。
 - Fear Ascended 万圣节活动已结束（官方 CC531 表述为 "may be behind us"）。
 

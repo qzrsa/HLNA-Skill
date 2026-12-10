@@ -101,7 +101,7 @@ HLNA-Skill/
 ## 专家能力概览
 
 - **生物对照**：原版生物（按官方地图归类）+ 官方付费 DLC 生物（Fantastic Tames / ARK: Dragontopia）+ 模组生物（ARK-Supreme），三类分开，避免混淆。
-- **版本更新**：内置至 **2026-12-10** 的更新记录——**ARK: Dragontopia 完整天空世界已于 12-10 上线**（Silvanor / Vitryon / Xeranox / Khoron / Zuffin 等新龙与天空世界、龙技能树、双桅飞艇等系统），服务器版本基线 **v98.9（2026-11-18）**；另含 v97 南巨「巅峰挑战 Apex Challenge」驯服重做（**仅 ASA 生效，ASE 仍为传统击晕驯服**）、Enigmasaur 上线、UE 5.8 升级、v98.2 的南巨 Wounded Fury 调整，以及 2026 Extra Life TLC 得主（雷龙 / 沧龙 / Mosasaurus / 异特龙）等社区动态；防止沿用旧版攻略，并对官方 Wiki 信息卡滞后于补丁的情况做出标注。
+- **版本更新**：内置至 **2026-12-10** 的更新记录——**ARK: Dragontopia 完整天空世界已于 12-10 上线**（Silvanor / Vitryon / Xeranox / Khoron / Zuffin 等新龙与天空世界、龙技能树、双桅飞艇等系统），服务器版本基线 **v98.9（2026-11-18）**；另含 v97 南巨「巅峰挑战 Apex Challenge」驯服重做（**仅 ASA 生效，ASE 仍为传统击晕驯服**）、Enigmasaur 上线、UE 5.8 升级、v98.2 的南巨 Wounded Fury 调整，以及 2026 Extra Life TLC 得主（雷龙 / 滑齿龙 / 沧龙 / 异特龙）等社区动态；防止沿用旧版攻略，并对官方 Wiki 信息卡滞后于补丁的情况做出标注。
 - **官方补丁入口**：内置 survivetheark 的 ASA 公告区、服务器补丁、PC / PS / Xbox 客户端补丁四个专用长期帖链接，判断发行版本号以服务器补丁帖为准（客户端帖常滞后）。
 - **BOSS 详情速查**：ASE 12 图 / 25 BOSS / 63 行，ASA 10 图 / 22 BOSS / 60 行，双版本独立、禁止跨版本套用；含血量、准入等级、神器/战利品贡品、贡品数量、γ/β/α 能量元素、泰克印痕解锁、掉落物。**2026-11-15 版已补齐全部组合 BOSS 的能量元素合计值**，并统一泰克物品命名与方舟术语（羽暴龙肺、袋狮钩爪、六角币等）。
 - **查证链**：wikily.gg 英文站（首选，词条最全、更新最快）→ wikily.gg 中文站（取中文译名，滞后时以英文站为准）→ survivetheark 官方论坛（含 ASA 公告 / 服务器补丁 / 客户端补丁专用入口）→ ark.wiki.gg（信息卡常滞后，放最后）；官方服倍率另查 wikily.gg/rates 与 dododex；服务器状态查 ark.fusey.gg / BattleMetrics / arkstatus。
