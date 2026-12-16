@@ -1,15 +1,161 @@
 # ASA 服务器补丁日志（Server Patch Notes）
 
-- 官方原帖：https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v989-updated-11182026/
-- 当前标注版本：**v98.9**
-- 收录版本条目：26（v98.9 / v98.6 / 98.2 / v96.6 / v94.22 / v94.7 / 93.36 / 93.33…）
+- 官方原帖：https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/
+- 当前标注版本：**v102.5**
+- 收录版本条目：33（v102.5 / v101.19 / v101.16 / v101.8 / v98.9 / v98.6 / 98.2 / v97…）
+- 抓取日期：2026-12-16（UTC+8）
+- 版本判定：帖内「Current ARK Official Server Network Servers Version」一行在 2026-12-15 快照中仅显示为 `v`（数值缺失，疑似官方编辑遗留）；**实际发行版本以帖子标题 `v102.5 (Updated: 12/15/2026)` 与正文最新条目 `v102.5 - Major version for Servers and Clients - 12/15/2026` 为准**，二者一致，故基线记为 v102.5。
 - 说明：发行版本号以此帖顶部「Current ARK Official Server Network Servers Version」为准；长期帖，原帖内滚动更新，URL 里的版本号只是标题快照。
 - 归档性质：官方补丁原文（更新日志），供 HLN-A 快速核对版本与改动；每次更新专家包时重新抓取以同步至最新。
 
 ---
 
-Current ARK Official Server Network Servers Version: v98.9
+Current ARK Official Server Network Servers Version: v
 You’ll also find these on our Official ARK Discord, along with smaller Live Ops updates that don’t warrant a forum post.
+### v102.5 - Major version for Servers and Clients - 12/15/2026
+Changes
+Dragons & Flight
+- Dragon Sprint on all Dragons is now unlocked by default, and Dive now costs 1 skill point.
+- Simplified Elemental Dragon offering missions by reducing some requirements and removing others.
+- Increased the taming phase timers for Xeranox’s Hunt, Khoron’s Petrify and Kill, and Vitryon’s crystal kills from 3 to 6 minutes.
+- Taming progress from qualifying kills during Xeranox’s Hunt and Vitryon’s crystal kill phase now scales with the target’s size.
+- Xeranox’s Hunt no longer selects Stone Army targets.
+- Made it easier to hit wild Khoron with a thrown Alchemy Shield during taming.
+- Khoron’s Quartz and Toxic Heavy Bites now deal damage on both snaps.
+- Increased the walking distance required during Qilin taming.
+- Reduced the teleport preparation time for the tamed Drathorak from 60 to 20 seconds.
+- Reduced Qilin’s flight unlock cost to 5 skill points, down from 10.
+World & Encounters
+- Increased wild creature spawns in the Scarlet Frostlands and Ashbloom Peaks.
+- Halved creature spawn counts in the void.
+- Expanded Zuffin spawns across Dragontopia’s biomes.
+- Prevented wild creatures from spawning on Watchtowers.
+- Added Magmasaur nests with eggs near existing Magmasaur spawn areas.
+- Doubled Golden Isle spawns and Gold harvesting yields.
+- Reduced Dragon Nest spawns.
+- Added Rockarrots to the Elder Tree biome.
+- Crystal cacti now yield sap when harvested.
+- Updated music across Dragontopia.
+Bug Fixes
+Dragontopia
+- Fixed an issue that caused flyers on Dragontopia to consume too much stamina for attacks and abilities.
+- Fixed player turrets taking too long to target airships entering their range.
+- Fixed creatures turning in place unexpectedly while on a rotating ship or airship.
+- Fixed the Evacuation Alert appearing too early during Fortress Assault.
+- Fixed the Drathorak reward crate floating above the ground.
+- Improved weak point targeting for unridden dragons during the Drathorak fight.
+- Fixed an issue that made Lumina’s Heavy Bite cooldown longer than intended.
+- Prevented environmental hazard damage during void rescues.
+- Fixed the void rescue halo lingering after mounting a flyer.
+- Fixed controller navigation when opening the brewing menu from the Potion Station inventory.
+- Replaced placeholder dome effects during Khoron taming.
+- Fixed the missing icon for unfertilized Zuffin eggs.
+- Fixed an issue where Dragontopia lights incorrectly required Lost Colony ownership.
+- Fixed a server crash related to the void system.
+Galaxy Wars
+- Fixed an issue that caused the Dropship’s Creature Transport mode to remove creature’s saddles
+- Fixed an issue accessing the Dropship’s Cryofridge and other onboard structure inventories.
+- Fixed players appearing to sit when using a bed while wearing the Federation Power Suit.
+General & Other Maps
+- Fixed Torpor and taming progress readings sometimes failing to update for unconscious creatures in stasis.
+- Fixed anti-mesh detection triggering incorrectly when teleporting into certain Astraeos boss arenas.
+- Fixed new Lost Colony single-player saves sometimes spawning excessive numbers of wild creatures.
+- Fixed Veilwyn clones transferring loot and harvested items to an overweight Veilwyn.
+- Fixed missing sounds when equipping gear in multiplayer.
+- Optimized Bloodstalker collision checks to reduce server processing costs.
+- Fixed incorrect range checks for structures attached to moving ships on dedicated servers.
+- Fixed several exploits.
+### v101.19 - Minor version for Servers
+- Demolishing Alchemy Turrets no longer returns resources.
+- Destroying Gold Catalyst Nodes now yields only one Gold Catalyst.
+- Grinding Gold Catalysts now yields 10 Gold instead of 100.
+- Improved the Qilin’s taming process.
+- Drathorak adjustments:
+- Effectively increased damage done to Drathorak’s weak points by 25% on all modes and difficulties, 50% on Single Player.
+- Reduced Draconic Tek Sword damage against the boss’s stone minions, now requiring approximately three hits to kill them.
+- Increased the chance of spawning Drathorak reward:
+- Gamma: 25%
+- Beta: 50%
+- Alpha: 75%
+- Single Player: 100%
+- Prevented damage from outside the arena grid during the boss fight.
+- Updated text and HUD notifications related to damage from outside the arena.
+- Fixed an issue that allowed dragons to transfer during ascension.
+- Fixed a crash that could occur when saving.
+### v101.16 - Minor version for Servers
+- Fixed an exploit
+- Temporarily disabled Marketplace from being placed on Dragontopia Official Servers
+- Added server commandline “-DisableHexagonStore” which prevents hexes from being spent or hexagon store from being activated
+- Set DisableHexagonStore live on Official Dragontopia Servers
+### v101.8 - Major Version
+ARK: Dragontopia is now live!
+Awaken in a cloudbound paradise of fractured floating islands where myths take flight. Guided by echoes of a lost dragonrider order, step off the edge and bond with the true rulers of the sky in ARK: Dragontopia
+- New Tameable Creatures
+- Pyraxus — Soaring from volcanic calderas on wings of flame and obsidian, this relentless powerhouse spreads consuming fire across enemy ranks, erupting into volcanic fury to scour weakened foes from the skies.
+- Nanuqo — Summon freezing rains and icy spikes to lock prey solid, then shatter frozen targets in a single crushing bite.
+- Khoron — A two-headed marvel of stone and venom, built for solo mastery or tandem flight with a partner.
+- Qilin — Gallop across land and cloud at breathtaking speed, deflecting blows mid-dash.
+- Silvanor — A living guardian of bark, thorns, and ancient wildwoods.
+- Vitryon — Shatter crackling orbs to snatch live crystals from midair, then unleash homing lightning salvos that leave enemies stunned.
+- Xeranox — Warped by the untamed magic of the Elemental Sanctum, this four-winged berserker turns every wound into battle-fury.
+- Zuffin — Worn on your back or wielded in hand, this spiky drake pilfers wild eggs unseen, shields you from harm, and launches like an explosive quill-bomb before zipping back.
+- Drathorak — An ancient colossus freed by those brave champions who conquer Dragontopia's ultimate endboss!
+- New Structures & Vehicles
+- Sky Platform and Sky Platform Generator — Claim the open clouds by anchoring tileable Sky Platforms around a powered Generator to raise your own aerial strongholds.
+- Air Shipyard, Flying Sloop and Flying Brigantine — Take the helm of rune-lifted Sloop and Brigantine warships to chart your own path through the skyworld.
+- Includes player-configurable Alchemy Cannons.
+- Potion Station — Brew dozens of alchemical concoctions from Crystals, Dragon Scales, Gold, and Catalysts - from flight, stealth, and gravity fields to crafting fortunes, transformations, and fuel.
+- Unlock a wide range of potion recipes.
+- New Weapons & Equipment
+- Draconic Armor — Outfit your survivor in the Draconic
+- Alchemy Shield — Parry blows to stagger attackers, then hurl your charged shield like a Captain's ricocheting boomerang through the enemy ranks.
+- Dragonfire Launcher — Bring heavy anti-air firepower to the ground with direct, guided, or homing rockets built to knock rival flyers from the sky.
+- Backpack Incubator — Strap fertilized eggs onto your back and complete field quests on the move to bond with your hatchlings and speed up dragon incubation.
+- New Cosmetics
+- Draconic Tileset Cosmetic — Style your fortress with the gold-trimmed Draconic Structure Tileset and matching skins for furnishings
+- Includes a full building tileset, seating, storage, signs, a billboard, and lights and lamps.
+- Ranger Cosmetic Outfit — Outfit the Draconic Ranger armor skins to look every inch the legendary dragonrider you are.
+Galaxy Wars: Day One Content is now live!
+Built to expand your survival game into the stars alongside Genesis Part 2, ARK Galaxy Wars brings heavy military hardware, tactical extraction tech, and large-scale galactic warfare to the world of ARK.
+- Day One content is now available to players who buy ARK: Galaxy Wars.
+- New Cosmetics
+- Federation Power Suit — Suit up for deep-space combat in heavy space-marine power armor, giving your survivor the hulking battle-ready look of a true galactic veteran.
+- Federation Power Rifle — Complete your loadout with a matching space-marine TEK Rifle skin, bringing burly sci-fi firepower to every firefight.
+- New Vehicle
+- Dropship — Take the helm of a heavy sci-fi VTOL ship built to carry your squad and tames straight into the heart of the fight.
+- New Structure
+- Creature Recall Beacon — Never leave a favorite tame stranded behind enemy lines again.
+Changes
+- Umbra, Lumina and Gargantar now spawn exclusively on Dragontopia.
+- Updated the crafting recipes for early-access dragon saddles and the Drake Claw to require Dragontopia resources.
+- Improved Drake Claw grappling mechanics.
+- Added a Quick Pickup keybind in structure placement mode for eligible structures you’ve placed.
+- Steam players can now check which map and DLC versions they have installed and see when a DLC version doesn’t match the base game.
+- Added Low, Medium and Max HDR options.
+- Reduced memory usage on Xbox Series S.
+Bug Fixes
+- Fixed an issue where Craft All could craft a different quantity than shown in multiplayer.
+- Fixed multiplayer issues with Rock Drake and Megalania climbing and the Magmasaur’s Searing Spit.
+- Fixed an issue where taking damage mid-transformation could leave a Ferox stuck, and corrected its ground attack speed.
+- Fixed an issue where creatures released from Cryopods could appear to be falling when server frame rates were low.
+- Fixed hit reactions interrupting attacks on some creatures.
+- Fixed an issue where a swimming Giganotosaurus could sit too low in the water, causing it and its rider to drown.
+- Restored the Giganotosaurus’s eating animation while asleep and the Therizinosaurus’s jump animation.
+- Fixed the wood-harvesting step of Gargantar taming.
+- Fixed structures sometimes failing to load while riding Umbra, Lumina or Gargantar in multiplayer.
+- Using the Drake Claw now cancels gliding.
+- Fixed Cryopod charge status failing to update when a Cryofridge was picked up or demolished.
+- Fixed train track support issues.
+- Restored the Wisp of Industry’s building range.
+- Fixed creature and structure renaming and folder creation in PS5 multiplayer.
+- Fixed several unintended gaps and hiding spots on Astraeos, along with stretched wooden planks on PS5 and Xbox.
+- Fixed HDR brightness issues and incorrect flame effects on the Pyromane’s smaller form.
+- Fixed the brush position in the female character painting preview, the Cursed Tek Sword icon and the Lost Colony tileset sign texture.
+- Fixed rubber-banding that could occur while running or jumping.
+- Reduced multiplayer hitching when rotating the character model in the inventory or when an Oasisaur comes into view.
+- Fixed an issue where the dynamic mod download cache could fail to make room for new downloads when full.
+- Fixed several client and server crashes.
+- Fixed several exploits.
 ### v98.9 Minor version for Servers and Steam Clients
 - Fixed a couple of client crashes.
 - Fixed a couple of server crashes.
@@ -48,7 +194,7 @@ Bug Fixes
 - Fixed logging out on a hoverskiff causing your character to respawn at the world origin when you log back in.
 - Fixed a haloing artifact on dinos and foliage at a distance.
 - Fix for unofficial server transfers. Characters will no longer be claimed or block upload if a character exists. It will still keep the character in the profile until it verifies the character downloaded correctly. Official server behavior has not changed.
-v97 - Major version for Servers and Clients - 11/06/2026
+### v97 - Major version for Servers and Clients - 11/06/2026
 New Content and Features
 Engine Upgrade 5.8 Release
 - Upgraded to Unreal Engine 5.8, optimizing rendering to reduce GPU workload and improve performance. Foliage and distant vistas are also improved across all platforms. Lumen Lite is currently enabled with select PC graphics settings, with broader support planned soon.
@@ -184,7 +330,7 @@ Bug Fixes
 - Fixed multiple crashes
 ### v96.6 - Major Version for Servers and Clients - 10/28/2026
 🔸Fear Ascended is now live! Full info can be found here: https://survivetheark.com/index.php?/articles.html/community-crunch-529-ghouls-just-wanna-have-fun-r2565/
-### v94.22 - Minor version for Steam Servers -   10/06/2026
+### v94.22 - Minor version for Steam Servers - 10/06/2026
 - Fixed some bosses becoming unresponsive at low server FPS.
 - Fixed an issue preventing the Genesis Part 1 land outpost from selling creatures.
 - Fixed players getting stuck when using the Concavenator’s Unbury ability in Single Player.
@@ -202,7 +348,7 @@ Bug Fixes
 - Fixed an intermittent performance issue when placing structures.
 - Fixed multiple exploits.
 ### v94.7 - Major version for Servers - 09/30/2026
-Fantastic Tames Season  1 Cerberax is now live!
+Fantastic Tames Season 1 Cerberax is now live!
 - A fearsome three-headed hound built for battle whose fire, venom, and electrical attacks are deadliest in combination. Ride solo or bring tribemates along to unleash even more of its power, as each head works in tandem to overwhelm even the fiercest opponents on the ARKs.
 - The Cerberax has been added to the following maps:
 - The Center
@@ -362,7 +508,7 @@ Bug Fixes
 - Fixed several crashes.
 ### v93.7 - Minor version for Servers - 08/27/2026
 - Fixed a server crash
-v93 - Major version for Servers and Clients - 08/27/2026
+### v93 - Major version for Servers and Clients - 08/27/2026
 New Content and Features
 Creatures
 - Added the Boaratos to Astraeos
@@ -377,7 +523,7 @@ Ships
 - Added the Trireme for owners of Astraeos
 - The ocean is no longer a passive boundary. Dynamic, rolling wave mechanics and new weather events transform the seas into a restless, shifting frontier, giving the new ancient Trireme warship the perfect arena for rough-water navigation.
 - The Shipyard and the various ship ammunition types can now also be crafted with Astraeos ownership
-- The shipyard can now be converted into “Galleon Mode,” reconfiguring the Shipyard to support the larger vessel
+- The shipyard can now be converted into “Galleon Mode,” reconfiguring the Shipyard to support the larger vessel
 - Added a rudder direction indicator on the Ship’s HUD
 Genesis Changes
 - Added three new Ocean Outposts:
@@ -386,7 +532,7 @@ Genesis Changes
 - Market Port
 - Added Land Outposts throughout the islands of the Genesis Ocean Biome
 - Discover 20 different Pirate Camp layouts, defeat the pirates occupying them, and claim their loot
-- You may instead encounter a friendly Market Camp, where neutral Pirate Merchants offer goods at a discounted price
+- You may instead encounter a friendly Market Camp, where neutral Pirate Merchants offer goods at a discounted price
 Astraeos Official Release v0.1.4
 New Additions
 - Added Abyssanthos, an expansive new deep-sea region featuring underwater air pockets suitable for base building
@@ -870,7 +1016,7 @@ Astraeos Official Release v0.1.3
 - Fixed Floating statue issues
 - Fixed Meshholes
 - Fixed Dinospawn issues
-v86 - Major version for Servers and Clients - 05/01/2026
+### v86 - Major version for Servers and Clients - 05/01/2026
 Gameplay Changes, Balance & QoL
 - On Lost Colony: Ruins of the Ascendant Cavern, Cavern of the Whispering Needle and Cavern of the Sapphire Cascades have had their entrances reduced in size
 - Note: These entrances were very open and easily accessible, particularly for larger creatures, so this change is intended to improve PvP viability and make them more defensible

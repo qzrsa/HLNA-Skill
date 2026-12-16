@@ -1,14 +1,140 @@
 # ASA PC 客户端补丁日志（Client Patch Notes）
 
-- 官方原帖：https://survivetheark.com/index.php?/forums/topic/708761-asa-pc-patch-notes-client-v989-updated-11192026/
-- 当前标注版本：**v98.9**
-- 收录版本条目：233（v98.9 / v98.4 / v94.7 / v92.35 / v92.23 / v92.21 / v91.8 / v89.24…）
+- 官方原帖：https://survivetheark.com/index.php?/forums/topic/708761-asa-pc-patch-notes-client-v1021-updated-12152026/
+- 当前标注版本：**v102.1**
+- 收录版本条目：248（v102.1 / v101.13 / v101.8 / v98.9 / v98.4 / v94.7 / v92.35 / v92.23…）
+- 抓取日期：2026-12-16（UTC+8）
+- 版本判定：帖子标题与正文最新条目均为 `v102.1 (12/15/2026)`；本快照中客户端帖尚未收录服务器侧的 v102.5，属已知滞后。
 - 说明：PC 客户端补丁帖；历史实测常滞后于服务器帖（判断当前发行版本优先看服务器帖）。长期帖，原帖内滚动更新。
 - 归档性质：官方补丁原文（更新日志），供 HLN-A 快速核对版本与改动；每次更新专家包时重新抓取以同步至最新。
 
 ---
 
 You’ll also find these on our Official ARK Discord, along with smaller Live Ops updates that don’t warrant a forum post.
+### v102.1 - Major version for Servers and Clients - 12/15/2026
+Changes
+Dragons & Flight
+- Dragon Sprint on all Dragons is now unlocked by default, and Dive now costs 1 skill point.
+- Simplified Elemental Dragon offering missions by reducing some requirements and removing others.
+- Increased the taming phase timers for Xeranox’s Hunt, Khoron’s Petrify and Kill, and Vitryon’s crystal kills from 3 to 6 minutes.
+- Taming progress from qualifying kills during Xeranox’s Hunt and Vitryon’s crystal kill phase now scales with the target’s size.
+- Xeranox’s Hunt no longer selects Stone Army targets.
+- Made it easier to hit wild Khoron with a thrown Alchemy Shield during taming.
+- Khoron’s Quartz and Toxic Heavy Bites now deal damage on both snaps.
+- Increased the walking distance required during Qilin taming.
+- Reduced the teleport preparation time for the tamed Drathorak from 60 to 20 seconds.
+- Reduced Qilin’s flight unlock cost to 5 skill points, down from 10.
+World & Encounters
+- Increased wild creature spawns in the Scarlet Frostlands and Ashbloom Peaks.
+- Halved creature spawn counts in the void.
+- Expanded Zuffin spawns across Dragontopia’s biomes.
+- Prevented wild creatures from spawning on Watchtowers.
+- Added Magmasaur nests with eggs near existing Magmasaur spawn areas.
+- Doubled Golden Isle spawns and Gold harvesting yields.
+- Reduced Dragon Nest spawns.
+- Added Rockarrots to the Elder Tree biome.
+- Crystal cacti now yield sap when harvested.
+- Updated music across Dragontopia.
+Bug Fixes
+Dragontopia
+- Fixed an issue that caused flyers on Dragontopia to consume too much stamina for attacks and abilities.
+- Fixed player turrets taking too long to target airships entering their range.
+- Fixed creatures turning in place unexpectedly while on a rotating ship or airship.
+- Fixed the Evacuation Alert appearing too early during Fortress Assault.
+- Fixed the Drathorak reward crate floating above the ground.
+- Improved weak point targeting for unridden dragons during the Drathorak fight.
+- Fixed an issue that made Lumina’s Heavy Bite cooldown longer than intended.
+- Prevented environmental hazard damage during void rescues.
+- Fixed the void rescue halo lingering after mounting a flyer.
+- Fixed controller navigation when opening the brewing menu from the Potion Station inventory.
+- Replaced placeholder dome effects during Khoron taming.
+- Fixed the missing icon for unfertilized Zuffin eggs.
+- Fixed an issue where Dragontopia lights incorrectly required Lost Colony ownership.
+- Fixed a server crash related to the void system.
+Galaxy Wars
+- Fixed an issue that caused the Dropship’s Creature Transport mode to remove creature’s saddles
+- Fixed an issue accessing the Dropship’s Cryofridge and other onboard structure inventories.
+- Fixed players appearing to sit when using a bed while wearing the Federation Power Suit.
+General & Other Maps
+- Fixed Torpor and taming progress readings sometimes failing to update for unconscious creatures in stasis.
+- Fixed anti-mesh detection triggering incorrectly when teleporting into certain Astraeos boss arenas.
+- Fixed new Lost Colony single-player saves sometimes spawning excessive numbers of wild creatures.
+- Fixed Veilwyn clones transferring loot and harvested items to an overweight Veilwyn.
+- Fixed missing sounds when equipping gear in multiplayer.
+- Optimized Bloodstalker collision checks to reduce server processing costs.
+- Fixed incorrect range checks for structures attached to moving ships on dedicated servers.
+- Fixed several exploits.
+### v101.13 - Minor version for Steam Clients
+- Fix for a crash encountered when crafting Galaxy Wars Recall Beacon.
+### v101.8 - Major Version
+ARK: Dragontopia is now live!
+Awaken in a cloudbound paradise of fractured floating islands where myths take flight. Guided by echoes of a lost dragonrider order, step off the edge and bond with the true rulers of the sky in ARK: Dragontopia
+- New Tameable Creatures
+- Pyraxus — Soaring from volcanic calderas on wings of flame and obsidian, this relentless powerhouse spreads consuming fire across enemy ranks, erupting into volcanic fury to scour weakened foes from the skies.
+- Nanuqo — Summon freezing rains and icy spikes to lock prey solid, then shatter frozen targets in a single crushing bite.
+- Khoron — A two-headed marvel of stone and venom, built for solo mastery or tandem flight with a partner.
+- Qilin — Gallop across land and cloud at breathtaking speed, deflecting blows mid-dash.
+- Silvanor — A living guardian of bark, thorns, and ancient wildwoods.
+- Vitryon — Shatter crackling orbs to snatch live crystals from midair, then unleash homing lightning salvos that leave enemies stunned.
+- Xeranox — Warped by the untamed magic of the Elemental Sanctum, this four-winged berserker turns every wound into battle-fury.
+- Zuffin — Worn on your back or wielded in hand, this spiky drake pilfers wild eggs unseen, shields you from harm, and launches like an explosive quill-bomb before zipping back.
+- Drathorak — An ancient colossus freed by those brave champions who conquer Dragontopia's ultimate endboss!
+- New Structures & Vehicles
+- Sky Platform and Sky Platform Generator — Claim the open clouds by anchoring tileable Sky Platforms around a powered Generator to raise your own aerial strongholds.
+- Air Shipyard, Flying Sloop and Flying Brigantine — Take the helm of rune-lifted Sloop and Brigantine warships to chart your own path through the skyworld.
+- Includes player-configurable Alchemy Cannons.
+- Potion Station — Brew dozens of alchemical concoctions from Crystals, Dragon Scales, Gold, and Catalysts - from flight, stealth, and gravity fields to crafting fortunes, transformations, and fuel.
+- Unlock a wide range of potion recipes.
+- New Weapons & Equipment
+- Draconic Armor — Outfit your survivor in the Draconic
+- Alchemy Shield — Parry blows to stagger attackers, then hurl your charged shield like a Captain's ricocheting boomerang through the enemy ranks.
+- Dragonfire Launcher — Bring heavy anti-air firepower to the ground with direct, guided, or homing rockets built to knock rival flyers from the sky.
+- Backpack Incubator — Strap fertilized eggs onto your back and complete field quests on the move to bond with your hatchlings and speed up dragon incubation.
+- New Cosmetics
+- Draconic Tileset Cosmetic — Style your fortress with the gold-trimmed Draconic Structure Tileset and matching skins for furnishings
+- Includes a full building tileset, seating, storage, signs, a billboard, and lights and lamps.
+- Ranger Cosmetic Outfit — Outfit the Draconic Ranger armor skins to look every inch the legendary dragonrider you are.
+Galaxy Wars: Day One Content is now live!
+Built to expand your survival game into the stars alongside Genesis Part 2, ARK Galaxy Wars brings heavy military hardware, tactical extraction tech, and large-scale galactic warfare to the world of ARK.
+- Day One content is now available to players who buy ARK: Galaxy Wars.
+- New Cosmetics
+- Federation Power Suit — Suit up for deep-space combat in heavy space-marine power armor, giving your survivor the hulking battle-ready look of a true galactic veteran.
+- Federation Power Rifle — Complete your loadout with a matching space-marine TEK Rifle skin, bringing burly sci-fi firepower to every firefight.
+- New Vehicle
+- Dropship — Take the helm of a heavy sci-fi VTOL ship built to carry your squad and tames straight into the heart of the fight.
+- New Structure
+- Creature Recall Beacon — Never leave a favorite tame stranded behind enemy lines again.
+Changes
+- Umbra, Lumina and Gargantar now spawn exclusively on Dragontopia.
+- Updated the crafting recipes for early-access dragon saddles and the Drake Claw to require Dragontopia resources.
+- Improved Drake Claw grappling mechanics.
+- Added a Quick Pickup keybind in structure placement mode for eligible structures you’ve placed.
+- Steam players can now check which map and DLC versions they have installed and see when a DLC version doesn’t match the base game.
+- Added Low, Medium and Max HDR options.
+- Reduced memory usage on Xbox Series S.
+Bug Fixes
+- Fixed an issue where Craft All could craft a different quantity than shown in multiplayer.
+- Fixed multiplayer issues with Rock Drake and Megalania climbing and the Magmasaur’s Searing Spit.
+- Fixed an issue where taking damage mid-transformation could leave a Ferox stuck, and corrected its ground attack speed.
+- Fixed an issue where creatures released from Cryopods could appear to be falling when server frame rates were low.
+- Fixed hit reactions interrupting attacks on some creatures.
+- Fixed an issue where a swimming Giganotosaurus could sit too low in the water, causing it and its rider to drown.
+- Restored the Giganotosaurus’s eating animation while asleep and the Therizinosaurus’s jump animation.
+- Fixed the wood-harvesting step of Gargantar taming.
+- Fixed structures sometimes failing to load while riding Umbra, Lumina or Gargantar in multiplayer.
+- Using the Drake Claw now cancels gliding.
+- Fixed Cryopod charge status failing to update when a Cryofridge was picked up or demolished.
+- Fixed train track support issues.
+- Restored the Wisp of Industry’s building range.
+- Fixed creature and structure renaming and folder creation in PS5 multiplayer.
+- Fixed several unintended gaps and hiding spots on Astraeos, along with stretched wooden planks on PS5 and Xbox.
+- Fixed HDR brightness issues and incorrect flame effects on the Pyromane’s smaller form.
+- Fixed the brush position in the female character painting preview, the Cursed Tek Sword icon and the Lost Colony tileset sign texture.
+- Fixed rubber-banding that could occur while running or jumping.
+- Reduced multiplayer hitching when rotating the character model in the inventory or when an Oasisaur comes into view.
+- Fixed an issue where the dynamic mod download cache could fail to make room for new downloads when full.
+- Fixed several client and server crashes.
+- Fixed several exploits.
 ### v98.9 Minor version for Servers and Steam Clients
 - Fixed a couple of client crashes.
 - Fixed a couple of server crashes.
@@ -22,8 +148,8 @@ You’ll also find these on our Official ARK Discord, along with smaller Live Op
 - Fixed lumen flashing in aberration when using DLSS
 - Fixed wasteland car wheels folding in on themselves.
 - Fixed default texture on water on Extinction
-### v94.7 - Major version for  Client - 09/30/2026
-Fantastic Tames Season  1 Cerberax is now live!
+### v94.7 - Major version for Client - 09/30/2026
+Fantastic Tames Season 1 Cerberax is now live!
 - A fearsome three-headed hound built for battle whose fire, venom, and electrical attacks are deadliest in combination. Ride solo or bring tribemates along to unleash even more of its power, as each head works in tandem to overwhelm even the fiercest opponents on the ARKs.
 - The Cerberax has been added to the following maps:
 - The Center
@@ -135,7 +261,7 @@ Ships
 - Added the Trireme for owners of Astraeos
 - The ocean is no longer a passive boundary. Dynamic, rolling wave mechanics and new weather events transform the seas into a restless, shifting frontier, giving the new ancient Trireme warship the perfect arena for rough-water navigation.
 - The Shipyard and the various ship ammunition types can now also be crafted with Astraeos ownership
-- The shipyard can now be converted into “Galleon Mode,” reconfiguring the Shipyard to support the larger vessel
+- The shipyard can now be converted into “Galleon Mode,” reconfiguring the Shipyard to support the larger vessel
 - Added a rudder direction indicator on the Ship’s HUD
 Genesis Changes
 - Added three new Ocean Outposts:
@@ -144,7 +270,7 @@ Genesis Changes
 - Market Port
 - Added Land Outposts throughout the islands of the Genesis Ocean Biome
 - Discover 20 different Pirate Camp layouts, defeat the pirates occupying them, and claim their loot
-- You may instead encounter a friendly Market Camp, where neutral Pirate Merchants offer goods at a discounted price
+- You may instead encounter a friendly Market Camp, where neutral Pirate Merchants offer goods at a discounted price
 Astraeos Official Release v0.1.4
 New Additions
 - Added Abyssanthos, an expansive new deep-sea region featuring underwater air pockets suitable for base building
@@ -626,7 +752,7 @@ Astraeos Official Release v0.1.3
 - Fixed Floating statue issues
 - Fixed Meshholes
 - Fixed Dinospawn issues
-v86 - Major version for Servers and Clients - 05/01/2026
+### v86 - Major version for Servers and Clients - 05/01/2026
 Gameplay Changes, Balance & QoL
 - On Lost Colony: Ruins of the Ascendant Cavern, Cavern of the Whispering Needle and Cavern of the Sapphire Cascades have had their entrances reduced in size
 - Note: These entrances were very open and easily accessible, particularly for larger creatures, so this change is intended to improve PvP viability and make them more defensible
@@ -732,7 +858,7 @@ Fixes
 - Fixed Warrior Rage not being learnable after Bloodlust
 ### v85.17 - Minor version for Steam and EGS clients - 04/01/2026
 - Fix for false Discord notifications
-v85 - Major version for Servers and Clients - 04/01/2026
+### v85 - Major version for Servers and Clients - 04/01/2026
 Eggcellent Event is now active!
 - New Eggcellent Adventure Content
 - New Event Creature: Flovis
@@ -862,7 +988,7 @@ Additional Fixes
 - Fix for crash using some mods.
 ### v83.21 - Minor version for Servers - 02/28/2026
 - Fixed a crash
-### v83.11 - Minor version for Xbox, Windows and  PlayStation Clients - 02/27/2026
+### v83.11 - Minor version for Xbox, Windows and PlayStation Clients - 02/27/2026
 - Fixed a crash when switching between uploaded characters.
 - Fix for Metal Structures causing overheating on Astraeos.
 - Fixed a couple mod related crashes.
@@ -879,7 +1005,7 @@ Additional Fixes
 - Fixed a crash.
 - This includes the fix for the servers:
 - Corrupted saves on impacted servers are being rolled back and restored.
-v83 - Major version for Servers and Clients - 02/25/2026
+### v83 - Major version for Servers and Clients - 02/25/2026
 Added to Astraeos:
 - New gigantic desert landmass: Pyranthos
 - New Bossfight: Manticore
@@ -1132,7 +1258,7 @@ Bug Fixes
 - CityOutpostAllowMaxStructuresNearby = 1
 ### v78.14 - Minor version for Steam clients - 01/15/2026
 - Fixed a crash.
-### v78.13 - Minor version for Steam/EGS Clients - 01/15/2026
+v78.13 - Minor version for Steam/EGS Clients - 01/15/2026
 (Single Player only until the server update goes out later today.)
 - Fixed Battle Rig front and rear damage immunity.,
 - Fixed Zombies so they are affected by movement-impairing mechanics.,
@@ -1258,14 +1384,14 @@ Bug fixes:
 - Fixed an issue preventing the Pristine Vulpite from being infused
 - Added a server command line to allow Veilwyn that are not mutated (or tamed on Lost Colony) to be transferred to Lost Colony on Unofficial servers: -allowicefox
 - Snow should no longer accumulate when covered by structures
-v57 Major version Update Winter Wonderland and Minor version for Servers v77.12
+### v57 Major version Update Winter Wonderland and Minor version for Servers v77.12
 - Fixed multiple crash bugs
 - Fixed a memory leak that occurs when no one is on the server. (We will continue to iterate on memory)
 - Adjusted spawn rates
 - Adjusted loot tables
 - Cryolophosaurus: Fixed an issue with the torpor spit not properly scaling with Cryo's melee stat
 Full Winter Wonderland details here
-v77.5 - Major version for Clients and Servers - 12/19/2025
+### v77.5 - Major version for Clients and Servers - 12/19/2025
 ARK: Lost Colony is now live!
 - New Tameable Creatures joining the Veilwyn & the Ossidon on Lost Colony:
 - Solwyn
@@ -1499,7 +1625,7 @@ Fixes
 - Fixed being unable to apply costumes to taxidermy.
 - Fixed various Exploits.
 ### v73.42 - Minor version for Steam Clients - 10/15/2025
-- Fixed visual issue with Custom cosmetics for Battlerigs  jittering.
+- Fixed visual issue with Custom cosmetics for Battlerigs jittering.
 - Elderclaw tending requirements on Aberrationo and Extinction no longer require Ammonite Bile.
 - Teleporting out of caves should no longer make destructible assets reappear on Client.
 - Fixed Megaraptor Camo skill after cryo.
@@ -1523,7 +1649,7 @@ Fixes
 - Fix for login issues.
 ### v73.26 - Minor version for Servers - 10/10/2025
 - Elderclaw totem explosion no longer does damage to players mounted on dinos
-v73.27 - Minor version for Steam Clients - 10/10/2025
+### v73.27 - Minor version for Steam Clients - 10/10/2025
 - Fixed "Player1" login failure.,
 - Fixed a crash.
 ### v73.25 - Minor version for Servers - 10/09/2025
@@ -1608,7 +1734,7 @@ Bug Fixes
 - Fixed several crashes
 ### v72.29 - Minor version for Steam Clients - 10/03/2025
 - The correct Graphics Quality setting should now apply when you go directly into Multiplayer
-### v72.28 -  Minor version for Servers - 10/03/2025
+### v72.28 - Minor version for Servers - 10/03/2025
 - Fixed creatures flying and swimming through the mesh.
 - Fixed a couple of exploits.
 ### v72.25 - Minor version for Steam Clients - 10/1/2025
@@ -1800,7 +1926,7 @@ Fixes
 - Fixed Backup saves for mod maps.
 - Fixed Thylacoleo missing swim animation when holding jump.
 - Fixed items going into the landscape when tossed on the ground.
-v68.24 - Minor version for Unofficial Servers only - 07/11/2025
+### v68.24 - Minor version for Unofficial Servers only - 07/11/2025
 - Optional unofficial server update for anyone who is having issues accessing structure inventories that are placed near world geometry
 ### v68.23 - Minor version for Steam Clients - 07/11/2025
 - Potentially fixed a bug with VRAM allocation where players would experience sudden FPS drops that would never or take a long time to recover. This patch also reverts the previous fix in v67 on the 20th of June, where we had instilled a temporary workaround that would dynamically manage VRAM to mitigate instances of memory buildup.
@@ -1890,7 +2016,7 @@ Ragnarok Changes & Fixes
 - Reduced weather event frequency
 - Fixed no snowfall during rain event within the snow biome
 - Fixed missing rain VFX during electrical storms
-- Extended the no-build radius outside of the labyrinth to prevent players blocking it (PVE only)
+- Extended the no-build radius outside of the labyrinth to prevent players blocking it (PVE only)
 - Added missing crystal nodes
 - Fixed some Palm fronds that were not pickupable
 - Fixed incorrect sapling scale in Redwoods
@@ -1951,12 +2077,12 @@ General Bug Fixes
 - Fixed Power Rangers Ptero Zord skin having backward jet VFX when equipped
 - Fixed invalid error message displaying when left clicking without a target with Tek Binoculars
 - Fixed multiple exploits
-v67.53 - Minor version for Steam clients - 06/27/2025
+### v67.53 - Minor version for Steam clients - 06/27/2025
 - Fixed jittering foliage for DLSS Frame Gen,
 - Fixed cases where DLSS Frame Gen would disable itself during gameplay,
 - BattlEye no longer prevents you from launching the game without internet connection,
 - Entitlement Checks for DLC ownership now correctly works without internet connection
-v67.51 - Minor version for Steam Clients - 06/27/2025
+### v67.51 - Minor version for Steam Clients - 06/27/2025
 - Fixed a crash caused by the hot bar
 ### v67.49 - Minor version for Servers and Clients - 06/27/2025
 - Fixed several Milestones not progressing correctly, this includes Boss Fights, Silica Pearls and Gunpowder crafting
@@ -2010,7 +2136,7 @@ Please note: This is just the first phase of the Player Skill Tree system. It wi
 - Essence Eater (2 ranks, 4 SP each):
 - 10% chance to gain +2.5/5% damage for 20s (stacks 3x) on mount kill.
 - Spectral Mount (Active, 13 SP):
--  Mount becomes spectral for 15s - no stamina cost, untargetable, immune to dismount.
+- Mount becomes spectral for 15s - no stamina cost, untargetable, immune to dismount.
 - Bonded Taming (3 ranks, 2 SP each):
 - Tamed creatures gain +10/20/30% imprint bonus.
 - Imprinter (2 ranks, 4 SP each):
@@ -2084,7 +2210,7 @@ Bug Fixes
 - Animation optimization
 - Now clears mods if multiple versions of the same mod are installed. Players will need to reinstall the affected mod when this occurs.
 - Note: All DLCs will require updating along with the client so if you experience crashes, please check again for DLC updates.
-v.66.47 - Minor version for Servers - 06/13/2025
+### v.66.47 - Minor version for Servers - 06/13/2025
 - Server will no longer boot if it is set as crossplay and a PC only mod is enabled.
 - Fixed a crash.
 - Fixed an Exploit.
@@ -2222,7 +2348,7 @@ Fixes
 ### v65.6 - Minor version for Servers - 04/23/2025
 - Fixed several exploits
 ### v65.3 (Steam v65.1)- Major version for Servers and Clients - 04/16/2025
-ClubARK & Eggcellent Adventure
+ClubARK & Eggcellent Adventure
 - Eggcellent Adventure is now live!
 - Unofficial server owners can apply this to their servers by adding "-Mods=877745" into their commandline
 - More info can be found here
@@ -2818,7 +2944,7 @@ Environment Fixes
 ### v58.49 - Minor version for all Servers - 01/23/2025
 - Fixed an issue where transferring to a different server would duplicate your engrams and implant, which could lead to being slot-capped.
 ### v58.47 - Minor version for all Servers - 01/22/2025
-To address recently fixed exploits that allowed items and creatures to exceed their intended levels and quality, we performed a one-time wipe of items and creatures affected by that exploit  on the Official Network and implemented a new cap.
+To address recently fixed exploits that allowed items and creatures to exceed their intended levels and quality, we performed a one-time wipe of items and creatures affected by that exploit on the Official Network and implemented a new cap.
 To support fairness and balance, enforcement measures are also taking place. Thank you for your patience as we work to maintain an even playing field and an enjoyable experience for everyone.
 Dino Wipe and New Cap Info
 New Configs in GameUserSettings.ini with Official Server defaults
@@ -2855,7 +2981,7 @@ Notes
 ### v58.36 - Minor version for Servers - 01/15/2025
 - Tribe Tower can no longer be placed in caves
 - Players no longer take damage from Corrupted Wyvern when riding or carried as a passenger
-- Adjusted Armadoggo's ammo box durability consumption to scale with weapon magazine size
+- Adjusted Armadoggo's ammo box durability consumption to scale with weapon magazine size
 - Added Dino targeting team checks for harvesting components when set to tribe-only. Previously only checked players.
 - In PVE, enemy tribes can no longer harvest other tribes' element nodes with dinos after completing all waves
 - Fixed missing Wasteland lights engram
@@ -2887,7 +3013,7 @@ Notes
 - Players will now be notified about vital missing components needed to drive, such as missing wheels or chassis.
 - Enforcers should now drop blueprints.
 - Adjusted Armadoggo entries in spawners to give them a chance to spawn with a pack
-- Fixed King Titan map  icon description
+- Fixed King Titan map icon description
 - Fixed skin material for Homodeus skin.
 - Fixed Ice Titan’s movement when mounting while it is rotating
 - Adjusted Dreadnoughtus Titan Slayer buff text to be more readable.
@@ -2912,7 +3038,7 @@ Notes
 ### v57.12 (v57.12 Steam Clients) - Major version for Servers and Clients - 12/20/2024
 NEW COMPANION
 - Armadoggo
-- Forge an unbreakable bond with your ultimate survival companion! More than just a pet, Armadoggo digs for treasure, fetches items, and protects you from harm, with powerful armor attachments to further enhance their abilities. And, yes, you can pet the dog!
+- Forge an unbreakable bond with your ultimate survival companion! More than just a pet, Armadoggo digs for treasure, fetches items, and protects you from harm, with powerful armor attachments to further enhance their abilities. And, yes, you can pet the dog!
 NEW VEHICLES
 - BattleRigs
 - Your key to Wasteland conquest! Customize these powerful, highly modular, all-terrain war machines with a variety of attachments and heavy-duty turrets, then blaze your own trail of destruction. Over 10,000 possible variations!
@@ -3116,7 +3242,7 @@ Fear Ascended Mod v8:
 - Pumpkin, Scarecrow and Gravestone that were previously unlocked as a cosmetic will be fixed on player respawn
 - Fixed Dodorex not interacting with foliage with Foliage Interaction enabled
 - Dodowyvern will now spawn every night on Scorched Earth
-v55 Major version for servers (v55.6 Steam Client)
+### v55 Major version for servers (v55.6 Steam Client)
 - Fixed issues with armor and skins not properly aligning on training dummies
 - Fixed textures not loading properly on training dummies, causing them to appear completely black
 - Fixed Gigantopithecus sliding on Zeppelin with structures
@@ -3185,7 +3311,7 @@ Minor version for Steam Clients v54.22
 - Cosmo eggs are now appropriately sized in Gigantoraptor saddle.
 - Ichthyornis should now bring 'golden' fishes in SP.
 ### v54.12 - Minor version for Steam Clients - 10/08/2024
-- Native FI implementation. (Frame Generation)
+- Native FI implementation. (Frame Generation)
 ### v54.11 - Minor version for Servers - 10/08/2024
 - Fixed an issue causing some structures to replicate very slowly or not at all.
 - Fixed some crashes
@@ -3211,7 +3337,7 @@ Minor version for Steam Clients v54.22
 - Fixed Angler losing its inventory component when caught and released in a Fish Basket
 - Fixed Aberration end cinematic issue that occurred with low/medium graphics settings
 - Fixed Reaper babies not spawning with random traits
-### v53.13 - Minor version for Servers - 10/01/2024
+### v53.13 - Minor version for Servers - 10/01/2024
 - Fixed an exploit.
 - Improved performance for Aberration servers.
 - Plant Z should now drop seeds and heal correctly.
@@ -3294,17 +3420,17 @@ Balance Changes:
 - Increased Doedicurus saddle cap from 74.5 to 124.0
 ### v52.37 - Minor Version for Steam Clients - 09/23/2024
 - Added additional debug logging for crashes
-### v52.36 - Minor Version for Steam Clients - 09/21/2024
+### v52.36 - Minor Version for Steam Clients - 09/21/2024
 - Fixed frequent crashing.
 ### v52.28 - Minor version for Servers - 09/19/2024
 - Fixed a crash.
 - Fixed an issue causing decreased performance on Aberration servers.
-### v52.27 - Minor version for Servers - 09/17/2024
+### v52.27 - Minor version for Servers - 09/17/2024
 - Fixed an issue where going into Photo Mode could cause a desync when exiting.
 - Fixed a few server crashes.
 ### v52.23 - Minor version for Servers - 09/13/2024
 - Fixed an issue with Rock Drake gliding on servers
-v.52.22 - Minor Version for Steam Clients - 13/09/2024
+### v.52.22 - Minor Version for Steam Clients - 13/09/2024
 - Fixed lighting flicker on Aberration
 - Fixed an unintentional bug with Cosmo that allowed players to fly
 ### v52.21 - Minor version for Servers - 09/13/2024
@@ -3315,7 +3441,7 @@ v.52.22 - Minor Version for Steam Clients - 13/09/2024
 ### v52.7 - Minor Version for Steam Clients - 05/09/2024
 - Fixed an issue where lighting and shadows would flicker violently.
 - Fixed potential crash related to Cosmo (but not really bc Cosmo would never do anything wrong hello?)
-v52.6 - Minor Version for PS5 Clients - 06/09/2024
+### v52.6 - Minor Version for PS5 Clients - 06/09/2024
 - Fixed client crash when logging into a server.
 - Fixed flashing that sometimes occurred the first time you login to a multiplayer server.
 Remastered all legacy Aberration creatures, items, structures and environment.
@@ -3562,7 +3688,7 @@ v11 Summer Bash Update - 07/26/2024
 ### v49.8 - Minor Steam Client - 07/24/2024
 - Fixed Mod UI refreshing after Premium Mod redemption
 - Fixed some cosmetic skins that weren't hiding eyelashes and eyebrows correctly when equipped.
-### v49.7  - Minor version for Servers - 07/22/2024
+### v49.7 - Minor version for Servers - 07/22/2024
 - Fixed an issue with structures piling up at the center of the map.
 - Fixed a crash related to destroying structures.
 - Fixed an exploitable back end crash.

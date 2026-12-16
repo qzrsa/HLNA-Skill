@@ -103,7 +103,7 @@ HLNA-Skill/
 ## 专家能力概览
 
 - **生物对照**：原版生物（按官方地图归类）+ 官方付费 DLC 生物（Fantastic Tames / ARK: Dragontopia）+ 模组生物（ARK-Supreme），三类分开，避免混淆。
-- **版本更新**：内置至 **2026-12-10** 的更新记录——**ARK: Dragontopia 完整天空世界定档太平洋时间 12-10 当晚上线，官方临近再公布确切时刻**（对应北京时间 12-11 白天；含 Silvanor / Vitryon / Xeranox / Khoron / Zuffin 等新龙与天空世界、龙技能树、双桅飞艇等系统），服务器版本基线 **v98.9（2026-11-18）**；另含 v97 南巨「巅峰挑战 Apex Challenge」驯服重做（**仅 ASA 生效，ASE 仍为传统击晕驯服**）、Enigmasaur 上线、UE 5.8 升级、v98.2 的南巨 Wounded Fury 调整，以及 2026 Extra Life TLC 得主（雷龙 / 滑齿龙 / 沧龙 / 异特龙）等社区动态；防止沿用旧版攻略，并对官方 Wiki 信息卡滞后于补丁的情况做出标注。
+- **版本更新**：内置至 **2026-12-16** 的更新记录——服务器版本基线 **v102.5（2026-12-15，服务器 + 客户端大版本）**，PC / PS / Xbox 客户端同期为 v102.1；**ARK: Dragontopia 与 ARK: Galaxy Wars 的上线大版本为 v101.8**（太平洋时间 2026-12-10 上线，含 Pyraxus / Nanuqo / Khoron / Qilin / Silvanor / Vitryon / Xeranox / Zuffin / Drathorak 九只新龙、天空平台与飞艇、药水台、炼金盾与龙火发射器、Dropship 等），并收录 v101.19（Drathorak 弱点伤害 +25%、奖励概率 25/50/75/100%）、v101.16（`-DisableHexagonStore` 命令行、Dragontopia 官服禁放 Marketplace）、v102.5（龙冲刺默认解锁、虚空刷怪减半、金岛刷新与采金翻倍等）逐条原文；另含 v97 南巨「巅峰挑战 Apex Challenge」驯服重做（**仅 ASA 生效，ASE 仍为传统击晕驯服**）、Enigmasaur 上线、UE 5.8 升级、v98.2 的南巨 Wounded Fury 调整，以及 2026 Extra Life TLC 得主（雷龙 / 滑齿龙 / 沧龙 / 异特龙）等社区动态；防止沿用旧版攻略，并对官方 Wiki 信息卡滞后于补丁的情况做出标注。
 - **官方补丁入口**：内置 survivetheark 的 ASA 公告区、服务器补丁、PC / PS / Xbox 客户端补丁四个专用长期帖链接，判断发行版本号以服务器补丁帖为准（客户端帖常滞后）。
 - **社区简报全量速查**：`references/community-crunch/` 收录 **2015–2026 全部 501 篇**官方 Community Crunch 的结构化摘要（要点 + 关键原句 + 原文链接，按年份分卷、带主题标签与总索引）。查「某期简报说了什么 / 某生物或 DLC 何时首次公布 / 历次活动与 TLC 沿革」时先本地检索，无需每次联网；具体数值仍按链接回原文核实。
 - **官方补丁日志**：`references/patch-notes/` 收录服务器补丁帖（发行版本以此为准）与 PC 客户端补丁帖的正文快照，含历次版本条目原文；随每次专家包更新同步至最新。查版本号与补丁改动原文时先读此目录。
