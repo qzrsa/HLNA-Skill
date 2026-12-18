@@ -40,7 +40,7 @@ HLN-A 是专注于《方舟：生存飞升》（ARK: Survival Ascended，简称 
      - ASA PlayStation 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715265-asa-playstation-patch-notes-client-v1021-updated-12152026/
      - ASA Xbox 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715262-asa-xbox-patch-notes-client-v1021-updated-12152026/
      - **使用要点**：URL 里的版本号（v1025 / v1021）只是标题快照，会随补丁更新而变，但 topic ID（如 773786）不变——直接访问该 topic 取最新条目，**不要用 URL 里的版本号判断当前版本**。
-     - ⚠️ **实测 2026-12-16：服务器帖标题 v102.5（12/15）；PC / PS / Xbox 三个客户端帖均为 v102.1（12/15）**（历史实测：11-15 服务器 v98.2 / 客户端 v94.7，12-10 服务器 v98.9）——客户端帖通常落后服务器帖一档，判断发行版本以服务器帖为准。另注意本次服务器帖顶部「Current ARK Official Server Network Servers Version」一行数值缺失（仅显示 `v`），此时**以帖子标题与正文最新条目为准**（两处均为 v102.5）。
+     - ⚠️ **实测 2026-12-18：服务器帖标题 v102.5（12/15）；PC / PS / Xbox 三个客户端帖均为 v102.1（12/15），当日复核两帖正文均无新增条目**（历史实测：11-15 服务器 v98.2 / 客户端 v94.7，12-10 服务器 v98.9，12-16 服务器 v102.5 / 客户端 v102.1）——客户端帖通常落后服务器帖一档，判断发行版本以服务器帖为准。另注意本次服务器帖顶部「Current ARK Official Server Network Servers Version」一行数值缺失（仅显示 `v`），此时**以帖子标题与正文最新条目为准**（两处均为 v102.5）。
    - 再次：https://survivetheark.com/index.php?/forums/ （官方论坛总入口，补丁说明原文与社区讨论）
    - 最后：https://ark.wiki.gg/ （英文官方社区 Wiki；信息卡常滞后于补丁，仅在前三者都无法确认时使用）
    - **wikily.gg 路径规则**（勿瞎猜路径，实测猜错会连续 404）：生物页 `/{lang}/ark-survival-ascended/dinosaurs/<英文小写名>`，例如 `/ark-survival-ascended/dinosaurs/giganotosaurus`——**是 `dinosaurs` 不是 `creatures`**；物品页 `.../items/<英文小写名>`；倍率页 `.../rates`；补丁汇总 `.../patches`。`{lang}` 取 `zh-cn`（中文站），英文站则省略该前段。
@@ -323,7 +323,7 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 ## 官方版本更新记录（近期）
 
-> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v102.5（2026-12-15）**；Dragontopia + Galaxy Wars 的上线大版本已在补丁帖中确认为 **v101.8**（此前 12-10 当日版本号未定，现已明确）。
+> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v102.5（2026-12-15）**；Dragontopia + Galaxy Wars 的上线大版本已在补丁帖中确认为 **v101.8**（此前 12-10 当日版本号未定，现已明确）。**2026-12-18 复核：服务器帖与 PC 客户端帖均无新增条目，v102.5 / v102.1 仍为最新；另有 12-22 预定更新（Splinterstone Watchtower 调整），尚未上线，见「官方日程 / 时效提示」。**
 
 ### v102.5 / 2026-12-15（服务器 + 客户端大版本）
 来源：survivetheark 服务器补丁帖（抓取 2026-12-16）。改动集中在 Dragontopia 的龙与飞行体验、刷新与 BOSS 收尾修复。
@@ -419,7 +419,12 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 **主要平衡调整（v97，与已收录生物相关）**：Umbra 等离子弹伤害 -30%、对玩家/驯服生物追踪 -50%，Umbra 与 Lumina 的 Projectile Burst -30%；Basilisk 吐息 -30%、Astrocetus 炸弹成长下调、Gloon 对玩家伤害 -50%、Karkinos 每级生命 -20%、Aureliax 基础及每级生命 -20%（官方服鞍甲上限 75）；Dreadnoughtus 炮弹 CD +50% 且受炮塔伤害 +50%。Gacha：单部落部署 >100 只触发喂食间隔惩罚（20–30 秒→60–90 秒），Game.ini 可配 `NumGachasPerTribeForPenalty=100`（=-1 关闭）、`GachasOverTribeLimitPenalty=3`。结构：官方服泰克克隆机限 1,000 米内 10 个 / 部落全服 50 个，平台鞍限 1 个泰克复制器，特斯拉线圈改用泰克结构伤害倍率。
 
-### 官方日程 / 时效提示（截至 2026-12-10）
+### 官方日程 / 时效提示（截至 2026-12-18）
+- ⏳ **2026-12-22（周二）预定更新：Splinterstone Watchtower 周边平衡调整**（官方公告 topic 774457《Upcoming Changes to the Splinterstone Watchtower》，发布 2026-12-17T01:02Z，抓取 2026-12-18）。原文要点：将调整 Splinterstone Watchtower 周边**地形**，**可能导致该区域既有建筑与基地被摧毁**，官方建议提前搬迁建筑、生物与贵重物品。
+  - **PvE**：新增**禁建区（No Build Zone）**。
+  - **PvP**：允许在瞭望塔周边建造（含放置炮塔、封堵通道）；**指定区域内建筑承受 12 倍伤害**；传送至瞭望塔的玩家自行承担风险；瞭望塔按**方尖碑 / 补给箱**同类处理，**不属于玩家出生点**，因此封堵或围炮塔**不受规则执行（enforcement）**。
+  - 涉及坐标（原文标注）：**Splinterstone Tower — 14.7, 57.9**；**Golden Savannah — 15.0, 54.7**。
+  - 来源：https://survivetheark.com/index.php?/forums/topic/774457-upcoming-changes-to-the-splinterstone-watchtower/ ⚠️ 该公告为**预定变更**，截至抓取日尚未上线；回答「是否已生效」须先查服务器补丁帖是否有对应条目与日期。
 - ✅ **ARK: Dragontopia 完整天空世界定档 2026-12-10 太平洋时间当晚上线**（官方 CC532/533/534/535 确认日期；**官方 Discord 于太平洋时间 12-10 进一步公告 "aiming to launch ARK: Dragontopia this evening, Pacific Time"，并称临近上线时会再给 heads-up 公布确切时刻**）：地图级 skyworld 全面开放，Silvanor / Vitryon / Xeranox / Khoron / Zuffin 等巨龙登场。详见上方「Dragontopia 完整版新增巨龙」。
   - **时区换算（回答「北京时间几点上线」必用）**：12 月太平洋时间为 PST（UTC-8），北京时间 UTC+8，**相差 16 小时**。官方只说「当晚（this evening）」而**未给确切钟点**，并明确会临近再通知——因此不可断言具体分钟。太平洋时间 12-10 傍晚（约 18:00–23:59 PST）≈ **北京时间 12-11 上午 10:00 至下午 15:59**；若按更晚的夜间上线则顺延。回答时须说明「官方尚未公布确切时刻，临近会另行通知」，以官方 Discord 与服务器补丁帖的实际推送为准，不要臆造精确时间。
   - 来源：官方 Discord 公告（Studio Wildcard，"Wildcard" 账号，消息编辑时间约太平洋时间 12-10）；CC535 原文仅写 "arrives December 10" 未给钟点。
