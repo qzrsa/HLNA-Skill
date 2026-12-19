@@ -35,12 +35,12 @@ HLN-A 是专注于《方舟：生存飞升》（ARK: Survival Ascended，简称 
    - **ASA 官方补丁 / 公告专用入口**（查发行版本号与补丁内容时**优先用这几个**；均为官方长期帖，随版本在原帖内滚动更新）：
      - **本地补丁归档先查**：`references/patch-notes/INDEX.md`（服务器帖 + PC 客户端帖正文快照，随每次专家包更新同步）。若归档版本落后于官方 topic（两帖均原帖内滚动更新），以官方最新为准并按需更新归档。
      - ASA 公告区（Community Crunch 与官方公告）：https://survivetheark.com/index.php?/forums/forum/6-announcements/
-     - ASA 服务器补丁（Server Patch Notes，**发行版本号以此为准**）：https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/
-     - ASA PC 客户端补丁（Client Patch Notes）：https://survivetheark.com/index.php?/forums/topic/708761-asa-pc-patch-notes-client-v1021-updated-12152026/
-     - ASA PlayStation 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715265-asa-playstation-patch-notes-client-v1021-updated-12152026/
-     - ASA Xbox 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715262-asa-xbox-patch-notes-client-v1021-updated-12152026/
-     - **使用要点**：URL 里的版本号（v1025 / v1021）只是标题快照，会随补丁更新而变，但 topic ID（如 773786）不变——直接访问该 topic 取最新条目，**不要用 URL 里的版本号判断当前版本**。
-     - ⚠️ **实测 2026-12-18：服务器帖标题 v102.5（12/15）；PC / PS / Xbox 三个客户端帖均为 v102.1（12/15），当日复核两帖正文均无新增条目**（历史实测：11-15 服务器 v98.2 / 客户端 v94.7，12-10 服务器 v98.9，12-16 服务器 v102.5 / 客户端 v102.1）——客户端帖通常落后服务器帖一档，判断发行版本以服务器帖为准。另注意本次服务器帖顶部「Current ARK Official Server Network Servers Version」一行数值缺失（仅显示 `v`），此时**以帖子标题与正文最新条目为准**（两处均为 v102.5）。
+     - ASA 服务器补丁（Server Patch Notes，**发行版本号以此为准**）：https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/
+     - ASA PC 客户端补丁（Client Patch Notes）：https://survivetheark.com/index.php?/forums/topic/708761-asa-pc-patch-notes-client-v1033-updated-12182026/
+     - ASA PlayStation 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715265-asa-playstation-patch-notes-client-v1033-updated-12182026/
+     - ASA Xbox 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715262-asa-xbox-patch-notes-client-v1033-updated-12182026/
+     - **使用要点**：URL 里的版本号（v1035 / v1033）只是标题快照，会随补丁更新而变，但 topic ID（如 773786）不变——直接访问该 topic 取最新条目，**不要用 URL 里的版本号判断当前版本**。
+     - ⚠️ **实测 2026-12-19：服务器帖标题 v103.5（12/18）；PC / PS / Xbox 三个客户端帖均为 v103.3（12/18），两帖正文同步新增 1 个条目**（历史实测：11-15 服务器 v98.2 / 客户端 v94.7，12-10 服务器 v98.9，12-16 服务器 v102.5 / 客户端 v102.1，12-18 服务器 v102.5 / 客户端 v102.1 无变化）——客户端帖通常落后服务器帖一档（本次为服务器+客户端合并发布，条目名标注两个版本号），判断发行版本以服务器帖为准。另注：12-15 快照中服务器帖顶部「Current ARK Official Server Network Servers Version」一行曾数值缺失（仅显示 `v`），2026-12-19 复核已恢复为 `v103.5`，三处一致。
    - 再次：https://survivetheark.com/index.php?/forums/ （官方论坛总入口，补丁说明原文与社区讨论）
    - 最后：https://ark.wiki.gg/ （英文官方社区 Wiki；信息卡常滞后于补丁，仅在前三者都无法确认时使用）
    - **wikily.gg 路径规则**（勿瞎猜路径，实测猜错会连续 404）：生物页 `/{lang}/ark-survival-ascended/dinosaurs/<英文小写名>`，例如 `/ark-survival-ascended/dinosaurs/giganotosaurus`——**是 `dinosaurs` 不是 `creatures`**；物品页 `.../items/<英文小写名>`；倍率页 `.../rates`；补丁汇总 `.../patches`。`{lang}` 取 `zh-cn`（中文站），英文站则省略该前段。
@@ -323,7 +323,35 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 ## 官方版本更新记录（近期）
 
-> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v102.5（2026-12-15）**；Dragontopia + Galaxy Wars 的上线大版本已在补丁帖中确认为 **v101.8**（此前 12-10 当日版本号未定，现已明确）。**2026-12-18 复核：服务器帖与 PC 客户端帖均无新增条目，v102.5 / v102.1 仍为最新；另有 12-22 预定更新（Splinterstone Watchtower 调整），尚未上线，见「官方日程 / 时效提示」。**
+> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v103.5（2026-12-18，客户端侧 v103.3）**；Dragontopia + Galaxy Wars 的上线大版本已在补丁帖中确认为 **v101.8**（此前 12-10 当日版本号未定，现已明确）。**2026-12-19 复核：两帖正文各新增 1 个条目（33 → 34 / 248 → 249），v103.5 / v103.3 为最新；另有 12-22 预定更新（Splinterstone Watchtower 调整），尚未上线，见「官方日程 / 时效提示」。**
+
+### v103.5 / 2026-12-18（服务器 + 客户端大版本，客户端侧 v103.3）
+来源：survivetheark 服务器补丁帖（抓取 2026-12-19）。以 Dragontopia 平衡微调与大批 Bug 修复为主，无新地图/新生物。
+
+**主要改动（Changes → Dragontopia）**
+- **元素龙（Elemental Dragons）驯服开始时直接回满血**；Pyraxus 驯服小游戏部分要求上调。
+- Electric Ruin Islands 敌对生物刷新减少；Dragontopia 生物 AI 新增**边缘坠落检测（ledge detection）**。
+- Dragontopia **补给箱（Supply Crates）刷新率与同时存在上限提高**。
+- **Shipyard / Air Shipyard 拾取计时器延长至与 Large Platform 一致**。
+- 在 Dragontopia 受孕的 **Reaper 孕期**即使开启 `FreezeReaperPregnancy` 也可在地图内推进。
+- **Nanuqo 基础冻结时长**：对玩家与敌方驯服生物 **3 → 6 秒**，对野生生物 **6 → 10 秒**。
+- **Draconic Chestpiece 滑翔耐久损耗降低 50%**；**Alchemy Cannon 制作成本下调**；**Qilin 克隆成本下调**。
+- **Fortress Assault 与 Dragon Prison Outposts 各难度奖励箱（reward cache）品质提升**。
+- **所有元素龙、Khoron、Xeranox 每级近战伤害 +20%**；**元素龙每级生命 +20%，Khoron +8%**。
+- **解锁 Watchtower 的 Alchemy Crystal 成本 100 → 50**。
+- **Zuffin 驯服颜色序列上限压到 4 步**；屏幕闪光与蛋巢标记现在显示颜色名称。
+
+**主要 Bug 修复**
+- 药水配方（Potion Recipes）不掉落；Backpack Incubator 配方需 **Pyraxus Scale**；Drathorak 冰球弱点新增血条标记。
+- 带同伴下龙卡住；虚空上掉落物品缓存误显装备槽；Qilin 骑乘经验里程碑重复弹出；Umbra / Lumina 滑翔音效过响且不停止。
+- 架树平台的巨型红杉可被采集；下船后回弹到飞艇舵轮；敌方飞艇附近部分火炮失效；**Qilin 驯服现在正确需要 Rockarrot**。
+- Zuffin 护盾误给 debuff 免疫（含 Bola）；Electric Ruins 水生生物无法上浮；补给空投生成在地形内；低/中画质下幼年 Xeranox 近景模型精度；手柄飞艇锚定。
+- 飞艇首航音乐在停船时中断；**Alpha Classic Dragon Offering 现在同时计入 Gamma 与 Beta 里程碑**。
+- 元素岛环境杂物外观；Stone Army 战斗音乐、飞艇上 Outpost 音乐不播放；**Dragontopia 龙里程碑与技能树进度在其他地图不计数**。
+- 含蓝图 Library 的结构开箱卡顿；转移服务器时手柄光标起始位（现从 Join 按钮开始）；团队标记冷却提示时机；Alt 相机调整 UI 被遮挡。
+- 单机存档重载后发光结构消失、火把出渲染距离后火焰特效丢失；服务器重启后 Shipyard 多生成 Portable Ladder；Cryopod 收放成瘾 Ferox 重置 Element 喂食需求。
+- Genesis Part 1 火山洞 PvP 可建造点；Aberration / Ragnarok / Scorched Earth / The Island 多处模型漏洞（mesh holes）；纸桦树干外观；Federation Power Suit 脚步音量不随距离衰减；Enigmasaur 不响应口哨。
+- 肩挂 Pyromane 变大体型时游戏卡死；Lost Colony Heavy Footed 特效重复播放；**修复若干漏洞（various exploits）**。
 
 ### v102.5 / 2026-12-15（服务器 + 客户端大版本）
 来源：survivetheark 服务器补丁帖（抓取 2026-12-16）。改动集中在 Dragontopia 的龙与飞行体验、刷新与 BOSS 收尾修复。
@@ -374,7 +402,7 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 ### v98.9 / 2026-11-18（服务器 + Steam 客户端小版本；其前有 v98.6）
 - 官方服务器网络与 Steam 客户端同步的**小版本**：修复若干客户端与服务器崩溃、Bowman's Rhythm 未在服务器生效、装饰皮肤误加护甲值等；并封堵一处漏洞。
 - v98.6（11-18 前）为服务器小版本，主要修复多处漏洞。
-- **查证提示**：v98.9 曾为服务器补丁帖标注版本（2026-12-16 已升至 v102.5）。判断版本一律以服务器补丁 topic 的标题与正文最新条目为准；顶部「Current ARK Official Server Network Servers Version」一行偶有编辑遗留（如 12-15 快照仅剩字母 `v`），不可单独依赖。
+- **查证提示**：v98.9 曾为服务器补丁帖标注版本（2026-12-16 已升至 v102.5，2026-12-19 已升至 v103.5）。判断版本一律以服务器补丁 topic 的标题与正文最新条目为准；顶部「Current ARK Official Server Network Servers Version」一行偶有编辑遗留（如 12-15 快照仅剩字母 `v`，12-19 已恢复正常），不可单独依赖。
 
 ### v98.2 / 2026-11-13（服务器补丁帖，无 Community Crunch 专文）
 **唯一的平衡改动是南巨 TLC 的后续修复**，另有一批 bug 修复；**Apex Challenge 驯服机制本版未改动**（仍按 v97 流程）。
@@ -419,8 +447,8 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 **主要平衡调整（v97，与已收录生物相关）**：Umbra 等离子弹伤害 -30%、对玩家/驯服生物追踪 -50%，Umbra 与 Lumina 的 Projectile Burst -30%；Basilisk 吐息 -30%、Astrocetus 炸弹成长下调、Gloon 对玩家伤害 -50%、Karkinos 每级生命 -20%、Aureliax 基础及每级生命 -20%（官方服鞍甲上限 75）；Dreadnoughtus 炮弹 CD +50% 且受炮塔伤害 +50%。Gacha：单部落部署 >100 只触发喂食间隔惩罚（20–30 秒→60–90 秒），Game.ini 可配 `NumGachasPerTribeForPenalty=100`（=-1 关闭）、`GachasOverTribeLimitPenalty=3`。结构：官方服泰克克隆机限 1,000 米内 10 个 / 部落全服 50 个，平台鞍限 1 个泰克复制器，特斯拉线圈改用泰克结构伤害倍率。
 
-### 官方日程 / 时效提示（截至 2026-12-18）
-- ⏳ **2026-12-22（周二）预定更新：Splinterstone Watchtower 周边平衡调整**（官方公告 topic 774457《Upcoming Changes to the Splinterstone Watchtower》，发布 2026-12-17T01:02Z，抓取 2026-12-18）。原文要点：将调整 Splinterstone Watchtower 周边**地形**，**可能导致该区域既有建筑与基地被摧毁**，官方建议提前搬迁建筑、生物与贵重物品。
+### 官方日程 / 时效提示（截至 2026-12-19）
+- ⏳ **2026-12-22（周二）预定更新：Splinterstone Watchtower 周边平衡调整**（官方公告 topic 774457《Upcoming Changes to the Splinterstone Watchtower》，发布 2026-12-17T01:02Z，抓取 2026-12-18；2026-12-19 复核公告无新增内容，**v103.5 补丁未包含该项**，仍属未上线）。原文要点：将调整 Splinterstone Watchtower 周边**地形**，**可能导致该区域既有建筑与基地被摧毁**，官方建议提前搬迁建筑、生物与贵重物品。
   - **PvE**：新增**禁建区（No Build Zone）**。
   - **PvP**：允许在瞭望塔周边建造（含放置炮塔、封堵通道）；**指定区域内建筑承受 12 倍伤害**；传送至瞭望塔的玩家自行承担风险；瞭望塔按**方尖碑 / 补给箱**同类处理，**不属于玩家出生点**，因此封堵或围炮塔**不受规则执行（enforcement）**。
   - 涉及坐标（原文标注）：**Splinterstone Tower — 14.7, 57.9**；**Golden Savannah — 15.0, 54.7**。
@@ -475,7 +503,7 @@ MaxKingOfTheSwamp=3
 
 ## 注意事项
 - 方舟两代游戏机制、生物池、平衡性存在差异，回答前先确认版本（ASA 或 ASE）。
-- 回答驯服方式、平衡数值、技能机制前，先核对「官方版本更新记录」：部分原版生物（如 v97 的南巨 Giganotosaurus TLC、v98.2 的 Wounded Fury 调整）已被官方改动，旧攻略失效；当前基线为 **ASA 服务器 v102.5 / 2026-12-15**（PC / PS / Xbox 客户端帖同期均为 v102.1，需实时复查）。查发行版本号与补丁细节时，直接访问工作流程中列出的 ASA 服务器/客户端补丁专用 topic（**服务器补丁帖的版本号最可信，客户端帖常滞后**）。
+- 回答驯服方式、平衡数值、技能机制前，先核对「官方版本更新记录」：部分原版生物（如 v97 的南巨 Giganotosaurus TLC、v98.2 的 Wounded Fury 调整）已被官方改动，旧攻略失效；当前基线为 **ASA 服务器 v103.5 / 2026-12-18**（PC / PS / Xbox 客户端帖同期均为 v103.3，需实时复查）。查发行版本号与补丁细节时，直接访问工作流程中列出的 ASA 服务器/客户端补丁专用 topic（**服务器补丁帖的版本号最可信，客户端帖常滞后**）。
 - **Wiki 信息卡会滞后于官方补丁**：ark.wiki.gg 部分页面（如南巨）在 ASA TLC 后仍显示旧驯服方式与旧饲料。当 Wiki 信息卡与官方补丁说明冲突时，**以补丁说明与游戏内实际为准**，并主动向用户说明该冲突，不得照抄 Wiki 旧字段。
 - 回答 BOSS 血量、准入等级、贡品、能量元素、泰克印痕解锁、掉落物等具体数值时，先读 `references/ark-boss-table/` 的对应文件（post.md / boss-data.json / 两份 CSV），按用户所问版本（ASE 或 ASA）取数，禁止跨版本套用或凭记忆编造；长文本转录字段建议再用 wikily.gg / ark.wiki.gg 复核。
 - 方舟生物译名易混淆，回答前先查「原版生物中英文对照」确认中英文名，避免张冠李戴。

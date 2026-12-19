@@ -1,16 +1,76 @@
 # ASA PC 客户端补丁日志（Client Patch Notes）
 
-- 官方原帖：https://survivetheark.com/index.php?/forums/topic/708761-asa-pc-patch-notes-client-v1021-updated-12152026/
-- 当前标注版本：**v102.1**
-- 收录版本条目：248（v102.1 / v101.13 / v101.8 / v98.9 / v98.4 / v94.7 / v92.35 / v92.23…）
-- 抓取日期：2026-12-18（UTC+8）；最近复核 2026-12-18，标题仍为 `v102.1 (Updated: 12/15/2026)`，正文最新条目仍为 v102.1，无新增条目（条目数保持 248）。
-- 版本判定：帖子标题与正文最新条目均为 `v102.1 (12/15/2026)`；本快照中客户端帖尚未收录服务器侧的 v102.5，属已知滞后。
+- 官方原帖：https://survivetheark.com/index.php?/forums/topic/708761-asa-pc-patch-notes-client-v1033-updated-12182026/
+- 当前标注版本：**v103.3**（2026-12-18）
+- 收录版本条目：249（v103.5 条目内标注客户端 v103.3 / v102.1 / v101.13 / v101.8 / v98.9 / v98.4 / v94.7 / v92.35 / v92.23…）
+- 抓取日期：2026-12-19（UTC+8）；最近复核 2026-12-19，标题 `v103.3 (Updated: 12/18/2026)`，正文最新条目 `v103.5 - Major version of Servers and Clients (v103.3) - 12/18/2026`；本次新增 1 条（248 → 249）。
+- 版本判定：该条目为服务器与客户端合并发布，服务器侧 v103.5、客户端侧 v103.3；帖子标题（客户端视角）标为 v103.3，二者指向同一次发布，故客户端基线记为 **v103.3**。此前 v102.5 / v102.1「标题与正文条目不同号」属同一命名方式，非滞后。
 - 说明：PC 客户端补丁帖；历史实测常滞后于服务器帖（判断当前发行版本优先看服务器帖）。长期帖，原帖内滚动更新。
 - 归档性质：官方补丁原文（更新日志），供 HLN-A 快速核对版本与改动；每次更新专家包时重新抓取以同步至最新。
 
 ---
 
 You’ll also find these on our Official ARK Discord, along with smaller Live Ops updates that don’t warrant a forum post.
+### v103.5 - Major version of Servers and Clients (v103.3) - 12/18/2026
+Changes
+Dragontopia
+- Elemental Dragons now heal to full when taming begins.
+- Increased some requirements during Pyraxus’s taming minigame.
+- Reduced aggressive creature spawns across the Electric Ruin Islands.
+- Added ledge detection for creature AI on Dragontopia.
+- Increased the spawn rate and maximum number of active Supply Crates on Dragontopia.
+- Extended the pickup timer for Shipyards and Air Shipyards to match Large Platforms.
+- Reaper pregnancies conceived on Dragontopia can now progress there even when FreezeReaperPregnancy is enabled.
+- Increased Nanuqo’s base Freeze duration from 3 to 6 seconds against players and enemy tames, and from 6 to 10 seconds against wild creatures.
+- Reduced Draconic Chestpiece durability loss while gliding by 50%.
+- Improved reward cache loot quality at every difficulty for Fortress Assault and Dragon Prison Outposts.
+- Reduced Alchemy Cannon crafting costs.
+- Reduced the cloning cost of Qilin.
+- Increased Melee Damage gained per level-up by 20% for all elemental dragons, Khoron, and Xeranox.
+- Increased Health gained per level-up by 20% for all elemental dragons and by 8% for Khoron.
+- Reduced the Alchemy Crystal cost to unlock a Watchtower from 100 to 50.
+- Capped Zuffin’s taming color sequence at four steps. On-screen flashes and egg nest markers now display color names.
+Bug Fixes
+- Fixed an issue that caused Potion Recipes not to drop.
+- Fixed the Backpack Incubator recipe to require a Pyraxus Scale.
+- Added a health marker for Drathorak’s Ice Ball weak point.
+- Fixed players getting stuck when dismounting a dragon while they had a companion.
+- Fixed creature item caches dropped over the void displaying equipment slots.
+- Fixed the completed Qilin riding XP milestone notification reappearing on dismount.
+- Fixed overly loud gliding sounds on Umbra and Lumina that could keep playing after gliding ended.
+- Prevented harvesting the large redwoods that support tree platforms on Dragontopia.
+- Fixed an issue that caused players to rubber-band back to the airship steering wheel after dismounting.
+- Fixed some airship cannons becoming unusable near enemy airships.
+- Qilin taming now correctly requires Rockarrots.
+- Adjusted ambient audio in parts of Dragontopia.
+- Fixed Zuffin shields incorrectly granting immunity to debuffs, including Bola effects.
+- Fixed aquatic creatures being unable to swim to the surface of a lake in the Electric Ruins.
+- Fixed a supply drop spawning inside the terrain.
+- Fixed baby Xeranox model detail up close on Low and Medium graphics settings.
+- Fixed airship anchoring with a gamepad.
+- Fixed the airship maiden voyage music cutting out when the ship stopped.
+- Crafting an Alpha Classic Dragon Offering now also grants credit for the Gamma and Beta milestones.
+- Improved the appearance of environmental clutter on the Elemental Island.
+- Fixed battle music failing to play when fighting Stone Army constructs.
+- Fixed Outpost music failing to play while aboard an airship.
+- Fixed Dragontopia dragon milestones and skill tree progress failing to track on other maps.
+- Fixed a hitch when opening the inventory of a structure linked to a Library containing blueprints.
+- Fixed the gamepad cursor’s starting position when selecting a server during a transfer. It now starts on the Join button.
+- The team ping cooldown notification now appears only when attempting to ping while on cooldown.
+- Fixed cases where other UI overlapped the camera adjustment UI while holding Alt.
+- Fixed certain light-emitting structures disappearing after reloading a single-player save.
+- Fixed torches and other fire-based lights losing their flame effects after going out of render range in single-player.
+- Fixed shipyards spawning extra Portable Ladders after server restarts.
+- Fixed an issue where Cryopodding and redeploying an addicted Ferox could reset its Element feeding requirement.
+- Fixed a spot in the Genesis Part 1 volcano cave where players could build on PvP servers.
+- Fixed multiple mesh holes across Aberration, Ragnarok, Scorched Earth and The Island.
+- Improved the appearance of paper birch trunks.
+- Fixed Federation Power Suit footsteps playing at full volume regardless of distance.
+- Fixed Enigmasaur failing to respond to whistle commands.
+- Fixed a game freeze when transforming a shoulder-mounted Pyromane into its large form.
+- Fixed Lost Colony’s Heavy Footed visual effect replaying whenever it came back into view.
+- Fixed various exploits.
+
 ### v102.1 - Major version for Servers and Clients - 12/15/2026
 Changes
 Dragons & Flight
