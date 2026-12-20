@@ -3,7 +3,7 @@
 - 官方原帖：https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/
 - 当前标注版本：**v103.5**（2026-12-18）
 - 收录版本条目：34（v103.5 / v102.5 / v101.19 / v101.16 / v101.8 / v98.9 / v98.6 / 98.2 / v97…）
-- 抓取日期：2026-12-19（UTC+8）；最近复核 2026-12-19，标题 `v103.5 (Updated: 12/18/2026)`，正文最新条目 `v103.5 - Major version of Servers and Clients (v103.3) - 12/18/2026`；本次新增 1 条（33 → 34），无中间版本条目。
+- 抓取日期：2026-12-19（UTC+8）；最近复核 2026-12-20，标题 `v103.5 (Updated: 12/18/2026)`，正文最新条目 `v103.5 - Major version of Servers and Clients (v103.3) - 12/18/2026`，顶部「Current ARK Official Server Network Servers Version: v103.5」，三处一致；本次**无新增条目**（维持 34 条），无中间版本。
 - 版本判定：标题、正文最新条目与顶部「Current ARK Official Server Network Servers Version」三处均为 v103.5。2026-12-15 快照中该行曾仅显示 `v`（官方编辑遗留），2026-12-19 复核时已恢复为 `v103.5`，此前的数值缺失问题已消除。
 - 说明：发行版本号以此帖顶部「Current ARK Official Server Network Servers Version」为准；长期帖，原帖内滚动更新，URL 里的版本号只是标题快照。
 - 归档性质：官方补丁原文（更新日志），供 HLN-A 快速核对版本与改动；每次更新专家包时重新抓取以同步至最新。

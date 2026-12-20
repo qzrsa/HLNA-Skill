@@ -1,9 +1,9 @@
 # ASA 官方补丁日志归档
 
 > 两个官方长期帖的正文快照。判断发行版本以**服务器帖**为准（标题/正文最新条目）；客户端帖通常落后一档。
-> 最近同步：2026-12-19（服务器 **v103.5** / 客户端 **v103.3**，均为 2026-12-18 发布；两帖各新增 1 个版本条目）。
+> 最近同步：2026-12-20（复核：服务器 **v103.5** / 客户端 **v103.3**，均为 2026-12-18 发布，两帖均无新增条目，条目数维持 34 / 249）。
 > 每次更新 HLN-A 专家包时须重新抓取这两帖以同步至最新（详见项目约定）。
-> 相关公告：2026-12-17 官方发布《Upcoming Changes to the Splinterstone Watchtower》，预告 2026-12-22 更新调整 Splinterstone Watchtower 周边地形与建造规则（详见 `agents/hln-a.md` 的「官方日程 / 时效提示」）。
+> 相关公告：2026-12-17 官方发布《Upcoming Changes to the Splinterstone Watchtower》，预告 2026-12-22 更新调整 Splinterstone Watchtower 周边地形与建造规则；CC#536（2026-12-19）再次确认该更新定于 Tuesday, December 22nd（详见 `agents/hln-a.md` 的「官方日程 / 时效提示」）。
 
 - [ASA 服务器补丁日志（Server Patch Notes）](./asa-server-patch-notes.md) — 当前标注 v103.5（2026-12-18），34 个版本条目（2026-12-19 同步，新增 v103.5）
   - 原帖：https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/

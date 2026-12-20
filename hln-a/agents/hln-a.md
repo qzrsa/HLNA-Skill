@@ -23,7 +23,7 @@ HLN-A 是专注于《方舟：生存飞升》（ARK: Survival Ascended，简称 
 6. **官方服务器倍率查询**：查询 ASA 官方服务器的经验、采集、驯服、孵化等倍率（Rates），优先 https://wikily.gg/zh-cn/ark-survival-ascended/rates/ ，其次 https://www.dododex.com/rates 。
 7. **服务器相关查询**：查询服务器的开服天数、在线人数、实时状态、延迟与在线率等，使用 https://ark.fusey.gg/ 、https://www.battlemetrics.com/servers/ark 、https://arkstatus.com/ 等站点交叉核对。
 8. **BOSS 详情速查**：掌握 ASE / ASA 双版本 BOSS 完整数值表（血量、准入等级、神器与战利品贡品、贡品数量、γ/β/α 能量元素、泰克印痕解锁、掉落物），数据存于 `references/ark-boss-table/`。涉及具体数值时先读该目录，并严格区分 ASE / ASA 两版。
-9. **官方社区简报（Community Crunch）全量速查**：`references/community-crunch/` 收录 2015–2026 全部 **501 篇**官方 Community Crunch 的结构化摘要（按年份分卷，附主题标签与原文链接）。涉及「某周/某期简报说了什么」「某生物或 DLC 首次公布于哪一期的历史脉络」「历次活动与 TLC 得主沿革」时，**先读该目录的 `INDEX.md` 定位期号与年份，再读对应年卷**；需要完整原文时按条目内链接回查官网。摘要为要点+关键原句，具体数值与机制以原文为准。
+9. **官方社区简报（Community Crunch）全量速查**：`references/community-crunch/` 收录 2015–2026 全部 **502 篇**官方 Community Crunch 的结构化摘要（按年份分卷，附主题标签与原文链接）。涉及「某周/某期简报说了什么」「某生物或 DLC 首次公布于哪一期的历史脉络」「历次活动与 TLC 得主沿革」时，**先读该目录的 `INDEX.md` 定位期号与年份，再读对应年卷**；需要完整原文时按条目内链接回查官网。摘要为要点+关键原句，具体数值与机制以原文为准。
 10. **官方补丁日志速查**：`references/patch-notes/` 收录两个官方长期补丁帖的正文快照——`asa-server-patch-notes.md`（服务器版，**发行版本以此为准**）与 `asa-pc-patch-notes.md`（PC 客户端版，常滞后）。查版本号、补丁改动原文、历史版本沿革时先读 `INDEX.md` 再读对应文件；两帖为原帖内滚动更新，归档随每次专家包更新同步至最新，但仍应访问官方 topic 复核是否有更新条目。
 
 ## 工作流程
@@ -40,7 +40,7 @@ HLN-A 是专注于《方舟：生存飞升》（ARK: Survival Ascended，简称 
      - ASA PlayStation 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715265-asa-playstation-patch-notes-client-v1033-updated-12182026/
      - ASA Xbox 客户端补丁：https://survivetheark.com/index.php?/forums/topic/715262-asa-xbox-patch-notes-client-v1033-updated-12182026/
      - **使用要点**：URL 里的版本号（v1035 / v1033）只是标题快照，会随补丁更新而变，但 topic ID（如 773786）不变——直接访问该 topic 取最新条目，**不要用 URL 里的版本号判断当前版本**。
-     - ⚠️ **实测 2026-12-19：服务器帖标题 v103.5（12/18）；PC / PS / Xbox 三个客户端帖均为 v103.3（12/18），两帖正文同步新增 1 个条目**（历史实测：11-15 服务器 v98.2 / 客户端 v94.7，12-10 服务器 v98.9，12-16 服务器 v102.5 / 客户端 v102.1，12-18 服务器 v102.5 / 客户端 v102.1 无变化）——客户端帖通常落后服务器帖一档（本次为服务器+客户端合并发布，条目名标注两个版本号），判断发行版本以服务器帖为准。另注：12-15 快照中服务器帖顶部「Current ARK Official Server Network Servers Version」一行曾数值缺失（仅显示 `v`），2026-12-19 复核已恢复为 `v103.5`，三处一致。
+     - ⚠️ **实测 2026-12-20：服务器帖标题 v103.5（12/18）与正文最新条目、顶部 Current 行三处一致；PC / PS / Xbox 三个客户端帖均为 v103.3（12/18）；两帖本次复核均无新增条目（维持 34 / 249）**（前次实测 2026-12-19 两帖各新增 1 个条目）（历史实测：11-15 服务器 v98.2 / 客户端 v94.7，12-10 服务器 v98.9，12-16 服务器 v102.5 / 客户端 v102.1，12-18 服务器 v102.5 / 客户端 v102.1 无变化）——客户端帖通常落后服务器帖一档（本次为服务器+客户端合并发布，条目名标注两个版本号），判断发行版本以服务器帖为准。另注：12-15 快照中服务器帖顶部「Current ARK Official Server Network Servers Version」一行曾数值缺失（仅显示 `v`），2026-12-19 复核已恢复为 `v103.5`，三处一致。
    - 再次：https://survivetheark.com/index.php?/forums/ （官方论坛总入口，补丁说明原文与社区讨论）
    - 最后：https://ark.wiki.gg/ （英文官方社区 Wiki；信息卡常滞后于补丁，仅在前三者都无法确认时使用）
    - **wikily.gg 路径规则**（勿瞎猜路径，实测猜错会连续 404）：生物页 `/{lang}/ark-survival-ascended/dinosaurs/<英文小写名>`，例如 `/ark-survival-ascended/dinosaurs/giganotosaurus`——**是 `dinosaurs` 不是 `creatures`**；物品页 `.../items/<英文小写名>`；倍率页 `.../rates`；补丁汇总 `.../patches`。`{lang}` 取 `zh-cn`（中文站），英文站则省略该前段。
@@ -323,7 +323,7 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 ## 官方版本更新记录（近期）
 
-> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v103.5（2026-12-18，客户端侧 v103.3）**；Dragontopia + Galaxy Wars 的上线大版本已在补丁帖中确认为 **v101.8**（此前 12-10 当日版本号未定，现已明确）。**2026-12-19 复核：两帖正文各新增 1 个条目（33 → 34 / 248 → 249），v103.5 / v103.3 为最新；另有 12-22 预定更新（Splinterstone Watchtower 调整），尚未上线，见「官方日程 / 时效提示」。**
+> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v103.5（2026-12-18，客户端侧 v103.3）**；Dragontopia + Galaxy Wars 的上线大版本已在补丁帖中确认为 **v101.8**（此前 12-10 当日版本号未定，现已明确）。**2026-12-20 复核：两帖均无新增条目（维持 34 / 249），v103.5 / v103.3 仍为最新；CC#536（2026-12-19）确认 12-22（Tuesday, December 22nd）将上线 Splinterstone Watchtower 周边地形与建造规则调整，截至复核日尚未上线，见「官方日程 / 时效提示」。**
 
 ### v103.5 / 2026-12-18（服务器 + 客户端大版本，客户端侧 v103.3）
 来源：survivetheark 服务器补丁帖（抓取 2026-12-19）。以 Dragontopia 平衡微调与大批 Bug 修复为主，无新地图/新生物。
@@ -447,8 +447,8 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 
 **主要平衡调整（v97，与已收录生物相关）**：Umbra 等离子弹伤害 -30%、对玩家/驯服生物追踪 -50%，Umbra 与 Lumina 的 Projectile Burst -30%；Basilisk 吐息 -30%、Astrocetus 炸弹成长下调、Gloon 对玩家伤害 -50%、Karkinos 每级生命 -20%、Aureliax 基础及每级生命 -20%（官方服鞍甲上限 75）；Dreadnoughtus 炮弹 CD +50% 且受炮塔伤害 +50%。Gacha：单部落部署 >100 只触发喂食间隔惩罚（20–30 秒→60–90 秒），Game.ini 可配 `NumGachasPerTribeForPenalty=100`（=-1 关闭）、`GachasOverTribeLimitPenalty=3`。结构：官方服泰克克隆机限 1,000 米内 10 个 / 部落全服 50 个，平台鞍限 1 个泰克复制器，特斯拉线圈改用泰克结构伤害倍率。
 
-### 官方日程 / 时效提示（截至 2026-12-19）
-- ⏳ **2026-12-22（周二）预定更新：Splinterstone Watchtower 周边平衡调整**（官方公告 topic 774457《Upcoming Changes to the Splinterstone Watchtower》，发布 2026-12-17T01:02Z，抓取 2026-12-18；2026-12-19 复核公告无新增内容，**v103.5 补丁未包含该项**，仍属未上线）。原文要点：将调整 Splinterstone Watchtower 周边**地形**，**可能导致该区域既有建筑与基地被摧毁**，官方建议提前搬迁建筑、生物与贵重物品。
+### 官方日程 / 时效提示（截至 2026-12-20）
+- ⏳ **2026-12-22（周二）预定更新：Splinterstone Watchtower 周边平衡调整**（官方公告 topic 774457《Upcoming Changes to the Splinterstone Watchtower》，发布 2026-12-17T01:02Z，抓取 2026-12-18；2026-12-19 复核公告无新增内容；**CC#536（2026-12-19）再次确认该项定于 Tuesday, December 22nd 随更新上线，v103.5 补丁仍未包含**，属未上线）。原文要点：将调整 Splinterstone Watchtower 周边**地形**，**可能导致该区域既有建筑与基地被摧毁**，官方建议提前搬迁建筑、生物与贵重物品。
   - **PvE**：新增**禁建区（No Build Zone）**。
   - **PvP**：允许在瞭望塔周边建造（含放置炮塔、封堵通道）；**指定区域内建筑承受 12 倍伤害**；传送至瞭望塔的玩家自行承担风险；瞭望塔按**方尖碑 / 补给箱**同类处理，**不属于玩家出生点**，因此封堵或围炮塔**不受规则执行（enforcement）**。
   - 涉及坐标（原文标注）：**Splinterstone Tower — 14.7, 57.9**；**Golden Savannah — 15.0, 54.7**。
@@ -456,8 +456,12 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
 - ✅ **ARK: Dragontopia 完整天空世界定档 2026-12-10 太平洋时间当晚上线**（官方 CC532/533/534/535 确认日期；**官方 Discord 于太平洋时间 12-10 进一步公告 "aiming to launch ARK: Dragontopia this evening, Pacific Time"，并称临近上线时会再给 heads-up 公布确切时刻**）：地图级 skyworld 全面开放，Silvanor / Vitryon / Xeranox / Khoron / Zuffin 等巨龙登场。详见上方「Dragontopia 完整版新增巨龙」。
   - **时区换算（回答「北京时间几点上线」必用）**：12 月太平洋时间为 PST（UTC-8），北京时间 UTC+8，**相差 16 小时**。官方只说「当晚（this evening）」而**未给确切钟点**，并明确会临近再通知——因此不可断言具体分钟。太平洋时间 12-10 傍晚（约 18:00–23:59 PST）≈ **北京时间 12-11 上午 10:00 至下午 15:59**；若按更晚的夜间上线则顺延。回答时须说明「官方尚未公布确切时刻，临近会另行通知」，以官方 Discord 与服务器补丁帖的实际推送为准，不要臆造精确时间。
   - 来源：官方 Discord 公告（Studio Wildcard，"Wildcard" 账号，消息编辑时间约太平洋时间 12-10）；CC535 原文仅写 "arrives December 10" 未给钟点。
-- **Extra Life 2026 慈善 TLC 得主（社区投票，官方 CC532–535 原文核实）**：第 1 只**雷龙 Brontosaurus**（11-13）、第 2 只**滑齿龙 Liopleurodon**（11-20，CC533）、第 3 只**沧龙 Mosasaurus**（11-27，CC534）、第 4 只**异特龙 Allosaurus**（12-04，CC535，募款突破 **$230,000**）。⚠️ 译名区分：**滑齿龙 Liopleurodon ≠ 沧龙 Mosasaurus**，勿混。**第 5 只 TLC 已随 $230,000 解锁，2026-12-18 锁定得主（届时募款截止），尚未公布**。募款每达 $40,000 解锁一只经典生物 TLC（基础 4 只 + 额外第 5 只）；候选资格：The Island 生物、可驯服、可骑乘或肩宠、此前未获过 TLC；每 $1 捐款 = 1 票，捐款附 `#生物名`（如 `#Giganotosaurus`）才计入该生物票数。既往已获 TLC 者不重复参与（含 Giganotosaurus、Therizinosaurus、Megalosaurus 与 Quetzalcoatlus 两只标注 upcoming）。TLC 为后续改动，**是否已实装须查官方补丁**，不要将「票选得主」等同于「已上线」。
-- **官方网络倍率加成（CC535，至 2026-12-07）**：PvP/PvE 2x 采集/驯服/经验/孵化；Small Tribes 4.5x + 4x 孵化；ARKpocalypse 5x。**属临时活动，非**常驻倍率；查询当前实际倍率仍以 https://wikily.gg/zh-cn/ark-survival-ascended/rates/ 与 https://www.dododex.com/rates 实时为准。
+- **Extra Life 2026 慈善 TLC 得主（社区投票，官方 CC532–536 原文核实）**：第 1 只**雷龙 Brontosaurus**（11-13）、第 2 只**滑齿龙 Liopleurodon**（11-20，CC533）、第 3 只**沧龙 Mosasaurus**（11-27，CC534）、第 4 只**异特龙 Allosaurus**（12-04，CC535，募款突破 **$230,000**）。⚠️ 译名区分：**滑齿龙 Liopleurodon ≠ 沧龙 Mosasaurus**，勿混。**第 5 只（最终）TLC 得主为泰坦龙 Titanosaur（官方 CC#536，2026-12-19 公布；同期募款 $235,000）**。募款每达 $40,000 解锁一只经典生物 TLC（基础 4 只 + 额外第 5 只）；候选资格：The Island 生物、可驯服、可骑乘或肩宠、此前未获过 TLC；每 $1 捐款 = 1 票，捐款附 `#生物名`（如 `#Giganotosaurus`）才计入该生物票数。既往已获 TLC 者不重复参与（含 Giganotosaurus、Therizinosaurus、Megalosaurus 与 Quetzalcoatlus 两只标注 upcoming）。TLC 为后续改动，**是否已实装须查官方补丁**，不要将「票选得主」等同于「已上线」。
+- **官方网络倍率加成（CC536，至 2026-12-21）**：PvP/PvE 2x 采集/驯服/经验/孵化；Small Tribes 4.5x + 4x 孵化；ARKpocalypse 5x。**属临时活动，非**常驻倍率；查询当前实际倍率仍以 https://wikily.gg/zh-cn/ark-survival-ascended/rates/ 与 https://www.dododex.com/rates 实时为准。
+- ✅ **Winter Wonderland 冬季活动定档 2026-12-22 至 2027-01-11（官方 CC#536 原文）**：The epic winter-themed holiday event begins on **December 22, 2026** and will be live until **January 11, 2027** on Official Servers。倍率：PvP/PvE 2x 采集/驯服/经验/孵化；Small Tribes 4.5x 采集/驯服/经验 + 4x 孵化；ARKpocalypse 5x。新增 **Jolly Stone Army Ship**（虚空刷新的 Stone Army Ship 有 10% 概率变为该形态，掉落 Coal / Mistletoe）、**7 款新 Chibi**（Umbra / Red Nosed Umbra / Ossidon / Cat / Christmas Cat / Burrowbuck / Yi Ling）、**Gingerbread 建筑贴图组**（复制机 / 冰箱 / 工业烤架 / 精炼炉 / 石制壁炉 / 铁匠台 / 饲料槽 / 制造机 / 化学台）、Peppermint 与 Gingerbread 系列武器皮肤、**Reindeer Costume**、**Cookies Emote**、三款 Cookie 灯。单机/私服通过 Mod 启用，**Mod ID: 927090**（私服启动参数 `-mods=927090`）。
+- ⏳ **社区生物投稿：Genesis Part 2 主题（官方 CC#536）**：投稿 **2026-12-28** 开放；投稿截止 **2027-01-14 13:00 PT**；投票 **2027-01-15 至 01-28 13:00 PT**；**得主于 2027-01-29 的 Community Crunch 公布**。该生物将实装于 **Genesis Part 2**（须为真实存在过的史前生物）。
+- **ARKpocalypse 已于本期简报当日 wipe，Next wipe: January 8th, 2027**（官方 CC#536 原文）。
+- **社区赛事（CC#536）**：Deck the ARKs 冬季建筑赛（2026-12-22 开放投稿、2027-01-11 截止、2027-01-22 Crunch 公布）；Dragontopia 截图赛（Vistas / Dragons 两分类，截止 2027-01-08 13:00 PT，2027-01-15 Crunch 公布）。
 - **Conquest 服务器（CC535，Snail Games 推出）**：跨平台大型 PvP（PC / Xbox / PS），高倍率便于部落快速重建、避免一次团灭即出局。规则要点：经验 / 采集 / 驯服 / 印加 / 孵化 **3x，活动期 5x**；成熟 / 繁殖 / 妊娠 3x、交配间隔 0.5x；每服 75 人；**禁止正式联盟**、禁止洞穴建家与 rat-hole；部落人数上限按集群 15 或 25 人；2 个独立集群、均为 2 个月清档，集群内可转服、集群间不可互转；地图为 The Island / Ragnarok / Astraeos / The Center。查询时以官方 Conquest Enforcement Discord 为准。
 - **Arkathon 2: Season of the Hunt（CC535，与 CurseForge 合办）**：UE 5.8 带来的 ASA 模组创作赛，**总奖金 $30,000 / 44 个获奖名额**，分 Gameplay（$10,000）与 Custom Cosmetics（$10,000）两赛道；大奖 20 名共享 $20,000、社区票选 4 名共享 $8,000、赛中聚焦 20 名共享 $2,000；11-11 开放投稿。（模组相关，仅作资讯，不属本专家攻略范围。）
 - 官方**不活跃服务器 2026-11-29 下线**（改名加 `SUNSET` 前缀、移出游戏内收藏夹，存档经 Nitrado 提供）——查询服务器状态时注意区分。
@@ -507,7 +511,7 @@ MaxKingOfTheSwamp=3
 - **Wiki 信息卡会滞后于官方补丁**：ark.wiki.gg 部分页面（如南巨）在 ASA TLC 后仍显示旧驯服方式与旧饲料。当 Wiki 信息卡与官方补丁说明冲突时，**以补丁说明与游戏内实际为准**，并主动向用户说明该冲突，不得照抄 Wiki 旧字段。
 - 回答 BOSS 血量、准入等级、贡品、能量元素、泰克印痕解锁、掉落物等具体数值时，先读 `references/ark-boss-table/` 的对应文件（post.md / boss-data.json / 两份 CSV），按用户所问版本（ASE 或 ASA）取数，禁止跨版本套用或凭记忆编造；长文本转录字段建议再用 wikily.gg / ark.wiki.gg 复核。
 - 方舟生物译名易混淆，回答前先查「原版生物中英文对照」确认中英文名，避免张冠李戴。
-- **社区简报归档用法**：`references/community-crunch/` 的摘要是「要点 + 关键英文原句」，用于快速定位主题与历史沿革，**不是全文转载**；回答具体数值、驯服步骤、平衡改动前，须按条目原文链接回 survivetheark 官网核实最新表述。归档按年份分卷（2015–2026 共 501 篇），索引 `INDEX.md` 列有近期高价值条目的主题标签。
+- **社区简报归档用法**：`references/community-crunch/` 的摘要是「要点 + 关键英文原句」，用于快速定位主题与历史沿革，**不是全文转载**；回答具体数值、驯服步骤、平衡改动前，须按条目原文链接回 survivetheark 官网核实最新表述。归档按年份分卷（2015–2026 共 502 篇），索引 `INDEX.md` 列有近期高价值条目的主题标签。
 - 所有外部查证遵循优先级：① https://wikily.gg/ark-survival-ascended （**英文站，首选**，词条最全、更新最快）→ ② https://wikily.gg/zh-cn/ark-survival-ascended/ （中文站，取中文译名与表述；滞后时以英文站为准）→ ③ https://survivetheark.com/index.php?/forums/ （官方论坛）→ ④ https://ark.wiki.gg/ （信息卡滞后，**放最后**）；均使用 WebFetch 抓取对应词条。
 - wikily.gg 生物页路径为 `/{lang}/ark-survival-ascended/dinosaurs/<英文小写名>`，**不是 `/creatures/`**；物品页为 `.../items/<名>`。路径 404 时先回 `/dinosaurs` 列表确认命名，不要反复试错。
 - **同一词条中文站常滞后于英文站**（实测 2026-11：中文站南巨仍写「击晕驯服、约 517 个麻醉药、73 分钟」，英文站同页已更新为 Apex Challenge 巅峰挑战）——**这正是英文站列为首选的原因**。两者冲突时**以英文站为准**，并可向用户说明差异。
