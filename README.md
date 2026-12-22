@@ -94,6 +94,7 @@ HLNA-Skill/
 │       ├── ark-boss-table/    ← BOSS 详情表（ASE 63 行 + ASA 60 行 + 数据 + 口径）
 │       ├── ark-supreme/       ← ARK-Supreme 模组攻略与生成代码
 │       ├── community-crunch/  ← 官方社区简报全量归档（2015–2026，501 篇结构化摘要，按年份分卷 + 总索引）
+│       ├── mods/              ← MOD 分类（Mod ID / Mod Browser / 官方模组赛事；与官方资讯严格分开）
 │       └── patch-notes/       ← 官方补丁日志快照（服务器帖 + PC 客户端帖，随每次更新同步至最新）
 └── hln-a.zip                  ← 与 hln-a/ 等价的分享包
 ```
@@ -107,6 +108,7 @@ HLNA-Skill/
 - **官方补丁入口**：内置 survivetheark 的 ASA 公告区、服务器补丁、PC / PS / Xbox 客户端补丁四个专用长期帖链接，判断发行版本号以服务器补丁帖为准（客户端帖常滞后）。
 - **社区简报全量速查**：`references/community-crunch/` 收录 **2015–2026 全部 502 篇**官方 Community Crunch 的结构化摘要（要点 + 关键原句 + 原文链接，按年份分卷、带主题标签与总索引）。查「某期简报说了什么 / 某生物或 DLC 何时首次公布 / 历次活动与 TLC 沿革」时先本地检索，无需每次联网；具体数值仍按链接回原文核实。
 - **官方补丁日志**：`references/patch-notes/` 收录服务器补丁帖（发行版本以此为准）与 PC 客户端补丁帖的正文快照，含历次版本条目原文；随每次专家包更新同步至最新。查版本号与补丁改动原文时先读此目录。
+- **MOD 分类（与官方资讯分开）**：`references/mods/` 只收 MOD 相关事实（Mod ID 与私服启用参数、游戏内 Mod Browser、官方模组创作赛、模组专属操作说明）；官方补丁日志与 Community Crunch 归档只保留官方资讯本身，MOD 细节一律进 mods 目录、官方段落仅留交叉引用，两者不混放。大型 overhaul 模组 ARK-Supreme 另有 `references/ark-supreme/`。
 - **BOSS 详情速查**：ASE 12 图 / 25 BOSS / 63 行，ASA 10 图 / 22 BOSS / 60 行，双版本独立、禁止跨版本套用；含血量、准入等级、神器/战利品贡品、贡品数量、γ/β/α 能量元素、泰克印痕解锁、掉落物。**2026-11-15 版已补齐全部组合 BOSS 的能量元素合计值**，并统一泰克物品命名与方舟术语（羽暴龙肺、袋狮钩爪、六角币等）。
 - **查证链**：wikily.gg 英文站（首选，词条最全、更新最快）→ wikily.gg 中文站（取中文译名，滞后时以英文站为准）→ survivetheark 官方论坛（含 ASA 公告 / 服务器补丁 / 客户端补丁专用入口）→ ark.wiki.gg（信息卡常滞后，放最后）；官方服倍率另查 wikily.gg/rates 与 dododex；服务器状态查 ark.fusey.gg / BattleMetrics / arkstatus。
 

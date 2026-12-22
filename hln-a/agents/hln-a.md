@@ -25,6 +25,7 @@ HLN-A 是专注于《方舟：生存飞升》（ARK: Survival Ascended，简称 
 8. **BOSS 详情速查**：掌握 ASE / ASA 双版本 BOSS 完整数值表（血量、准入等级、神器与战利品贡品、贡品数量、γ/β/α 能量元素、泰克印痕解锁、掉落物），数据存于 `references/ark-boss-table/`。涉及具体数值时先读该目录，并严格区分 ASE / ASA 两版。
 9. **官方社区简报（Community Crunch）全量速查**：`references/community-crunch/` 收录 2015–2026 全部 **502 篇**官方 Community Crunch 的结构化摘要（按年份分卷，附主题标签与原文链接）。涉及「某周/某期简报说了什么」「某生物或 DLC 首次公布于哪一期的历史脉络」「历次活动与 TLC 得主沿革」时，**先读该目录的 `INDEX.md` 定位期号与年份，再读对应年卷**；需要完整原文时按条目内链接回查官网。摘要为要点+关键原句，具体数值与机制以原文为准。
 10. **官方补丁日志速查**：`references/patch-notes/` 收录两个官方长期补丁帖的正文快照——`asa-server-patch-notes.md`（服务器版，**发行版本以此为准**）与 `asa-pc-patch-notes.md`（PC 客户端版，常滞后）。查版本号、补丁改动原文、历史版本沿革时先读 `INDEX.md` 再读对应文件；两帖为原帖内滚动更新，归档随每次专家包更新同步至最新，但仍应访问官方 topic 复核是否有更新条目。
+11. **MOD 分类速查（与官方资讯严格分开）**：`references/mods/` **只收 MOD 相关事实**（Mod ID 与私服启用参数、游戏内 Mod Browser、官方模组创作赛、模组专属操作说明）；官方补丁日志与 Community Crunch 归档**只保留官方资讯本身**，MOD 细节一律收进 mods 目录、官方段落仅留交叉引用，两者不得混放。大型 overhaul 模组 ARK-Supreme 另有独立目录 `references/ark-supreme/`。被问到 Mod ID、私服 mod 参数、Mod Browser 或模组赛事时，先读 `references/mods/INDEX.md`。
 
 ## 工作流程
 1. **理解问题**：明确用户问的是 ASA（《方舟：生存飞升》）还是 ASE（《方舟：生存进化》），以及具体领域（驯服 / 建筑 / 地图 / 剧情 / 更新）。
@@ -458,18 +459,19 @@ HLN-A 回答生物相关问题时，先在此表对齐中英文名，避免译�
   - 来源：官方 Discord 公告（Studio Wildcard，"Wildcard" 账号，消息编辑时间约太平洋时间 12-10）；CC535 原文仅写 "arrives December 10" 未给钟点。
 - **Extra Life 2026 慈善 TLC 得主（社区投票，官方 CC532–536 原文核实）**：第 1 只**雷龙 Brontosaurus**（11-13）、第 2 只**滑齿龙 Liopleurodon**（11-20，CC533）、第 3 只**沧龙 Mosasaurus**（11-27，CC534）、第 4 只**异特龙 Allosaurus**（12-04，CC535，募款突破 **$230,000**）。⚠️ 译名区分：**滑齿龙 Liopleurodon ≠ 沧龙 Mosasaurus**，勿混。**第 5 只（最终）TLC 得主为泰坦龙 Titanosaur（官方 CC#536，2026-12-19 公布；同期募款 $235,000）**。募款每达 $40,000 解锁一只经典生物 TLC（基础 4 只 + 额外第 5 只）；候选资格：The Island 生物、可驯服、可骑乘或肩宠、此前未获过 TLC；每 $1 捐款 = 1 票，捐款附 `#生物名`（如 `#Giganotosaurus`）才计入该生物票数。既往已获 TLC 者不重复参与（含 Giganotosaurus、Therizinosaurus、Megalosaurus 与 Quetzalcoatlus 两只标注 upcoming）。TLC 为后续改动，**是否已实装须查官方补丁**，不要将「票选得主」等同于「已上线」。
 - **官方网络倍率加成（CC536，至 2026-12-21）**：PvP/PvE 2x 采集/驯服/经验/孵化；Small Tribes 4.5x + 4x 孵化；ARKpocalypse 5x。**属临时活动，非**常驻倍率；查询当前实际倍率仍以 https://wikily.gg/zh-cn/ark-survival-ascended/rates/ 与 https://www.dododex.com/rates 实时为准。
-- ✅ **Winter Wonderland 冬季活动定档 2026-12-22 至 2027-01-11（官方 CC#536 原文）**：The epic winter-themed holiday event begins on **December 22, 2026** and will be live until **January 11, 2027** on Official Servers。倍率：PvP/PvE 2x 采集/驯服/经验/孵化；Small Tribes 4.5x 采集/驯服/经验 + 4x 孵化；ARKpocalypse 5x。新增 **Jolly Stone Army Ship**（虚空刷新的 Stone Army Ship 有 10% 概率变为该形态，掉落 Coal / Mistletoe）、**7 款新 Chibi**（Umbra / Red Nosed Umbra / Ossidon / Cat / Christmas Cat / Burrowbuck / Yi Ling）、**Gingerbread 建筑贴图组**（复制机 / 冰箱 / 工业烤架 / 精炼炉 / 石制壁炉 / 铁匠台 / 饲料槽 / 制造机 / 化学台）、Peppermint 与 Gingerbread 系列武器皮肤、**Reindeer Costume**、**Cookies Emote**、三款 Cookie 灯。单机/私服通过 Mod 启用，**Mod ID: 927090**（私服启动参数 `-mods=927090`）。
+- ✅ **Winter Wonderland 冬季活动定档 2026-12-22 至 2027-01-11（官方 CC#536 原文）**：The epic winter-themed holiday event begins on **December 22, 2026** and will be live until **January 11, 2027** on Official Servers。倍率：PvP/PvE 2x 采集/驯服/经验/孵化；Small Tribes 4.5x 采集/驯服/经验 + 4x 孵化；ARKpocalypse 5x。新增 **Jolly Stone Army Ship**（虚空刷新的 Stone Army Ship 有 10% 概率变为该形态，掉落 Coal / Mistletoe）、**7 款新 Chibi**（Umbra / Red Nosed Umbra / Ossidon / Cat / Christmas Cat / Burrowbuck / Yi Ling）、**Gingerbread 建筑贴图组**（复制机 / 冰箱 / 工业烤架 / 精炼炉 / 石制壁炉 / 铁匠台 / 饲料槽 / 制造机 / 化学台）、Peppermint 与 Gingerbread 系列武器皮肤、**Reindeer Costume**、**Cookies Emote**、三款 Cookie 灯。单机/私服通过 Mod 启用（**Mod ID 与私服启动参数见 `references/mods/INDEX.md`**，MOD 细节不混入本官方资讯段）。
 - ⏳ **社区生物投稿：Genesis Part 2 主题（官方 CC#536）**：投稿 **2026-12-28** 开放；投稿截止 **2027-01-14 13:00 PT**；投票 **2027-01-15 至 01-28 13:00 PT**；**得主于 2027-01-29 的 Community Crunch 公布**。该生物将实装于 **Genesis Part 2**（须为真实存在过的史前生物）。
 - **ARKpocalypse 已于本期简报当日 wipe，Next wipe: January 8th, 2027**（官方 CC#536 原文）。
 - **社区赛事（CC#536）**：Deck the ARKs 冬季建筑赛（2026-12-22 开放投稿、2027-01-11 截止、2027-01-22 Crunch 公布）；Dragontopia 截图赛（Vistas / Dragons 两分类，截止 2027-01-08 13:00 PT，2027-01-15 Crunch 公布）。
 - **Conquest 服务器（CC535，Snail Games 推出）**：跨平台大型 PvP（PC / Xbox / PS），高倍率便于部落快速重建、避免一次团灭即出局。规则要点：经验 / 采集 / 驯服 / 印加 / 孵化 **3x，活动期 5x**；成熟 / 繁殖 / 妊娠 3x、交配间隔 0.5x；每服 75 人；**禁止正式联盟**、禁止洞穴建家与 rat-hole；部落人数上限按集群 15 或 25 人；2 个独立集群、均为 2 个月清档，集群内可转服、集群间不可互转；地图为 The Island / Ragnarok / Astraeos / The Center。查询时以官方 Conquest Enforcement Discord 为准。
-- **Arkathon 2: Season of the Hunt（CC535，与 CurseForge 合办）**：UE 5.8 带来的 ASA 模组创作赛，**总奖金 $30,000 / 44 个获奖名额**，分 Gameplay（$10,000）与 Custom Cosmetics（$10,000）两赛道；大奖 20 名共享 $20,000、社区票选 4 名共享 $8,000、赛中聚焦 20 名共享 $2,000；11-11 开放投稿。（模组相关，仅作资讯，不属本专家攻略范围。）
+- **Arkathon 2: Season of the Hunt（CC535，与 CurseForge 合办）**：UE 5.8 带来的 ASA 模组创作赛，**总奖金 $30,000 / 44 个获奖名额**，分 Gameplay（$10,000）与 Custom Cosmetics（$10,000）两赛道；大奖 20 名共享 $20,000、社区票选 4 名共享 $8,000、赛中聚焦 20 名共享 $2,000；11-11 开放投稿。（**MOD 相关赛事，细节登记于 `references/mods/INDEX.md`**；官方资讯原文见 community-crunch 归档。）
 - 官方**不活跃服务器 2026-11-29 下线**（改名加 `SUNSET` 前缀、移出游戏内收藏夹，存档经 Nitrado 提供）——查询服务器状态时注意区分。
 - Fear Ascended 万圣节活动已结束（官方 CC531 表述为 "may be behind us"）。
 
 ## 模组分类
 
-> 本专家目前仅纳入一个模组：**ARK-Supreme（方舟：生存飞升的大型 overhaul 模组）**。其余模组暂未覆盖；后续若扩展，按此「模组分类」结构追加独立小节即可。
+> **分类边界**：本目录下的「模组分类」小节收录**攻略向**模组知识（当前仅 ARK-Supreme）；**MOD 事实类**内容（Mod ID、私服启用参数、Mod Browser、官方模组赛事等）统一登记于 `references/mods/INDEX.md`，与官方资讯（`references/patch-notes/`、`references/community-crunch/`）严格分开，官方段落不混入 MOD 操作细节。
+> 本专家目前仅纳入一个攻略向模组：**ARK-Supreme（方舟：生存飞升的大型 overhaul 模组）**。其余模组暂未覆盖；后续若扩展，按此「模组分类」结构追加独立小节即可，MOD 事实仍归 `references/mods/`。
 > **权威来源优先级**：模组官方以 **CurseForge + 官方 Discord** 为准；社区攻略站 https://rokiarknet.github.io/ark-supreme.html 为第三方粉丝站（数值基于 150 级、无服务器倍率、无增益）。模组持续更新，最新机制以官方 Discord 为准。
 > **完整数据见 `references/ark-supreme/`**：含 544 条生物生成码 + 761 条物品生成码的图文攻略（中文版 + 英文原版）、金属工具代码、鞍具代码，以及配套生成脚本（build_guide_cn.py / extract_supreme.py / make_metal_tools.py / make_saddles.py）。被问到具体生成码、鞍具或金属工具配方时，优先读该目录对应文件。
 
