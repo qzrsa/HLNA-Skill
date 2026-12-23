@@ -1,11 +1,31 @@
-# 官方版本更新记录·近期速览（v97 – v103.5）
+# 官方版本更新记录·近期速览（v97 – v104.5）
 
 > 由 `agents/hln-a.md` 拆分外置（2026-12-22），按需读取。官方补丁原文以 `asa-server-patch-notes.md`（服务器帖，**发行版本以此为准**）与 `asa-pc-patch-notes.md`（PC 客户端帖）为准；本文件是中文要点速览，随每日同步更新。
-> 最近复核：2026-12-22（服务器 v103.5 / 客户端 v103.3，均 2026-12-18 发布，两帖无新增条目）。
+> 最近复核：2026-12-23（服务器 **v104.5** / Steam 客户端 **v104.3**，均 2026-12-22 发布，两帖各新增 1 条）。
 
 ## 版本条目速览（近期）
 
-> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v103.5（2026-12-18，客户端侧 v103.3）**；Dragontopia + Galaxy Wars 的上线大版本已在补丁帖中确认为 **v101.8**（此前 12-10 当日版本号未定，现已明确）。**2026-12-22 复核：两帖均无新增条目（维持 34 / 249），v103.5 / v103.3 仍为最新；CC#536（2026-12-19）确认 12-22（Tuesday, December 22nd）将上线 Splinterstone Watchtower 周边地形与建造规则调整，截至复核日尚未上线，见 `../../agents/hln-a.md` 的「官方日程 / 时效提示」。**
+> 数据优先级同查证链：survivetheark 官方 Community Crunch（补丁原文最权威）→ wikily.gg 英文站 → wikily.gg 中文站 → ark.wiki.gg（信息卡常滞后，最后参考）。以下均为**已上线**的官方改动；回答版本、驯服、平衡相关问题时以此为准，**切勿沿用旧版本机制**。服务器发行版本基线为 **v104.5（2026-12-22，Steam 客户端侧 v104.3）**；Dragontopia + Galaxy Wars 的上线大版本已在补丁帖中确认为 **v101.8**（此前 12-10 当日版本号未定，现已明确）。**2026-12-23 复核：两帖各新增 1 条（35 / 250），v104.5 条目首行明示 Winter Wonderland 已上线；12-22 的 Splinterstone Watchtower 调整在该条目中未见对应改动，仍属未落地，见 `../../agents/hln-a.md` 的「官方日程 / 时效提示」。**
+
+### v104.5 / 2026-12-22（服务器 + 客户端大版本，Steam 客户端侧 v104.3）
+来源：survivetheark 服务器补丁帖（抓取 2026-12-23）。条目首行明示 **Winter Wonderland is now live!**（冬季活动随本版上线）。以 Dragontopia 平衡微调与 Bug 修复为主，无新地图/新生物。
+
+**主要改动（Changes）**
+- **Xeranox 治疗技能（C 键）冷却上调至 45 秒**。
+- 击败 **Drathorak** 现在为每位符合条件的玩家发放**可放置旗帜**，并在 BOSS 战利品箱中添加**奖杯**。
+- **Bob’s Tall Tales Piano 新增 Dragontopia 曲目**。
+- **元素岛（Elemental Island）默认停机间隔由 5 个游戏日缩短至 3 个游戏日**。
+- **元素岛停机参数（新增，写入 `[ServerSettings]` / GameUserSettings.ini）**：
+  - `ElementalIslandShutdownFrequencyMultiplier=1.66667`（默认 1，与官服一致）——控制停机发生频率，设为 **0** 则岛屿永久停机并安全。
+  - `ElementalIslandShutdownDurationMultiplier=1`（默认 1）——控制单次停机时长，设为 **2** 则时长翻倍（半天 → 一天）；设为 **0** 则岛屿永久充能且危险。
+
+**主要 Bug 修复**
+- Dragontopia 骑飞行生物时可能被传送出洞穴；生物风增益（wind boosts）导致的服务器卡死。
+- Dragontopia 虚空死亡时快捷栏物品丢失；**Vitryon 水晶采集里程碑**无法完成。
+- 单个龙蛋周围刷新过多巨龙；Dragontopia 世界边界附近使用 Ping Tracker 环形菜单导致多人断连。
+- **Steampunk Forge 重启后无法熔炼 Dragontopia Gold**；多人下飞艇（Airships）与运输艇（Dropships）碰撞问题。
+- 官方 Dragontopia 服务器生物刷新率提升；**Gene Scanner** 在官方 Dragontopia 服务器功能异常。
+- Dragontopia 部分模型破洞（mesh holes）；另有若干漏洞（exploits）修复。
 
 ### v103.5 / 2026-12-18（服务器 + 客户端大版本，客户端侧 v103.3）
 来源：survivetheark 服务器补丁帖（抓取 2026-12-19）。以 Dragontopia 平衡微调与大批 Bug 修复为主，无新地图/新生物。

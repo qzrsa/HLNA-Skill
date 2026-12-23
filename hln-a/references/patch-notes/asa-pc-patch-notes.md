@@ -1,16 +1,44 @@
 # ASA PC 客户端补丁日志（Client Patch Notes）
 
-- 官方原帖：https://survivetheark.com/index.php?/forums/topic/708761-asa-pc-patch-notes-client-v1033-updated-12182026/
-- 当前标注版本：**v103.3**（2026-12-18）
-- 收录版本条目：249（v103.5 条目内标注客户端 v103.3 / v102.1 / v101.13 / v101.8 / v98.9 / v98.4 / v94.7 / v92.35 / v92.23…）
-- 抓取日期：2026-12-19（UTC+8）；最近复核 2026-12-20，标题 `v103.3 (Updated: 12/18/2026)`，正文最新条目 `v103.5 - Major version of Servers and Clients (v103.3) - 12/18/2026`；本次**无新增条目**（维持 249 条）。
-- 版本判定：该条目为服务器与客户端合并发布，服务器侧 v103.5、客户端侧 v103.3；帖子标题（客户端视角）标为 v103.3，二者指向同一次发布，故客户端基线记为 **v103.3**。此前 v102.5 / v102.1「标题与正文条目不同号」属同一命名方式，非滞后。
+- 官方原帖：https://survivetheark.com/index.php?/forums/topic/708761-asa-pc-patch-notes-client-v1043-updated-12222026/
+- 当前标注版本：**v104.3**（2026-12-22，Steam 客户端）
+- 收录版本条目：250（v104.3 / v103.5 条目内标注客户端 v103.3 / v102.1 / v101.13 / v101.8 / v98.9 / v98.4 / v94.7 / v92.35 / v92.23…）
+- 抓取日期：2026-12-23（UTC+8）；最近复核 2026-12-23，标题 `v104.3 (Updated: 12/22/2026)`，正文最新条目 `v104.3 - Major version for Steam Clients - 12/22/2026`；本次**新增 1 条**（249 → 250），slug 变为 `...v1043-updated-12222026`。
+- 版本判定：本条目标题明确限定 **Steam Clients**（服务器侧 v104.5、Steam 客户端侧 v104.3），正文改动内容与服务器帖 v104.5 条目**逐条相同**，属同一次发布。故客户端基线记为 **v104.3**；判发行版本仍以服务器帖为准。
 - 说明：PC 客户端补丁帖；历史实测常滞后于服务器帖（判断当前发行版本优先看服务器帖）。长期帖，原帖内滚动更新。
 - 归档性质：官方补丁原文（更新日志），供 HLN-A 快速核对版本与改动；每次更新专家包时重新抓取以同步至最新。
 
 ---
 
 You’ll also find these on our Official ARK Discord, along with smaller Live Ops updates that don’t warrant a forum post.
+### v104.3 - Major version for Steam Clients - 12/22/2026
+Winter Wonderland is now live!
+Full Winter Wonderland details here
+Changes
+- Increased the cooldown of Xeranox’s healing ability (C) to 45 seconds.
+- Defeating Drathorak now awards a placeable flag to each eligible player and adds a trophy to the boss loot container.
+- Added Dragontopia music to the Bob’s Tall Tales Piano.
+- Reduced the default interval between Elemental Island shutdowns from 5 to 3 in-game days.
+Elemental Island Shutdown Settings
+Unofficial server owners and single-player hosts can adjust these settings under [ServerSettings] in GameUserSettings.ini. Both default to 1, which matches Official settings.
+ElementalIslandShutdownFrequencyMultiplier=1.66667
+ElementalIslandShutdownDurationMultiplier=1
+ElementalIslandShutdownFrequencyMultiplier controls how often shutdowns occur. Set it to 0 to keep the island permanently shut down and safe.
+ElementalIslandShutdownDurationMultiplier controls how long each shutdown lasts. A value of 2 doubles the duration. For example, a half-day shutdown becomes a full day. Set it to 0 to keep the island permanently charged and dangerous.
+Bug Fixes
+- Fixed an issue that could teleport players out of a cave while riding a flyer on Dragontopia.
+- Fixed a server hang related to creature wind boosts.
+- Fixed hotbar items being lost when dying in the void on Dragontopia.
+- Fixed an issue that prevented Vitryon from completing its crystal harvesting milestone.
+- Fixed too many dragons spawning around Dragon Nests with a single egg.
+- Fixed a multiplayer disconnect when using the Ping Tracker’s radial menu near Dragontopia’s world border.
+- Fixed the Steampunk Forge failing to smelt Dragontopia Gold after a restart.
+- Fixed collision issues with Airships and Dropships in multiplayer.
+- Improved creature spawn rates across Official Dragontopia servers.
+- Fixed functionality issues with the Gene Scanner on Official Dragontopia servers.
+- Fixed some mesh holes on Dragontopia.
+- Fixed various exploits.
+
 ### v103.5 - Major version of Servers and Clients (v103.3) - 12/18/2026
 Changes
 Dragontopia
